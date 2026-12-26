@@ -1,0 +1,1639 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Electron-Mediated Néel Order and Singlet Insulator Gaps in Pure Half-Filled Kondo Lattices",
+    "description": "We prove both regimes of the Doniach phase diagram on the same microscopic half-filled spin-1/2 Kondo lattice Hamiltonian with no direct exchange between localized spins (J_H = 0) and centered on-site Hubbard repulsion u ≥ 0. On a finite site set V, each site carries one spin-1/2 itinerant electron orbital and one localized spin-1/2 moment in an 8-dimensional local occupation basis, with energies in units of the hopping amplitude t = 1 and real symmetric hopping matrix J. The Hamiltonian is H(o, J, g, u) = -∑_{i,j,σ} J_{ij} c_{iσ}† c_{jσ} + ∑_i (g s_i·S_i + (u/2)(n_i - 1)²), where c_{iσ} obeys the canonical anticommutation relations for any injective site order o, s_i and S_i are the electron and localized spin-1/2 operators, and Q_i = n_i - 1 is the centered charge. Real states (State) are normalized real-symmetric positive linear functionals on real matrices, and half filling (Half) is selected by vanishing second moment of total charge Q_tot = ∑_i Q_i (proved equivalent to the zero-charge sector). We verify the CAR, the local exchange decomposition s_i·S_i = (1 - Q_i²)/4 - P_i (with P_i the local singlet projector), plaquette π-flux on cubic tori of side 4m + 6 (Cube m), and existence of a half-filled ground state on every finite box. At strong coupling, for zero-diagonal symmetric hopping with squared row norm at most z, g > 0, u ≥ 0, and g² ≥ 27z, every half-filled ground state satisfies 13g²(q + τ) + (39gu/2)q ≤ 27z p and mean singlet weight p ≥ 13g²/(13g² + 27z), where p, q, and τ are the site averages of P_i, Q_i², and T_i = 1 - P_i - Q_i²; this gives p ≥ 13/14 at g ≥ 9 on zero-flux honeycomb tori of cell period L + 3 (Honey L) and p ≥ 26/27 at g ≥ 18 on Cube m. A Kirkwood-Thomas matrix similarity transformation yields a volume-independent unique half-filled singlet ground state (Insulator) with neutral gap d = g - 45Z, charge gap (3d/4 + u/2)|q| for nonzero charge changes q, and magnetic variance bound 4d ω(M(f)²) ≤ g ∑_i f_i² (for M(f) = ∑_i f_i S_i^z) whenever ∑_j |J_{ij}| ≤ Z, u ≥ 0, and g ≥ 155Z. Symmetry-sharpened multiplet estimates reach g ≥ 9 (d = g - 177/20) on Honey L and g ≥ 18 (d = g - 177/10) on Cube m for all u ≥ 0, with sitewise singlet lower bounds 13/14 and 26/27, a grand-canonical chemical-potential plateau |μ| < 3d/4 + u/2 over arbitrary charge-fluctuating states, and ℓ²-decaying thermodynamic spin correlations ∑_j W_{ij}² ≤ g/(16d) (so W_{ij} → 0 at infinity) together with O(R⁻²) decay of R × R honeycomb cell variances. At all g > 0 and u ≥ 0 on any connected real bipartite box (including Honey L and Cube m), the half-filled ground state is the unique global singlet with a positive finite-volume gap and strict staggered correlation signs η_i η_j ω(S_i^z S_j^z) > 0, η_i η_j ω(S_i^z s_j^z) < 0, and η_i η_j ω(s_i^z s_j^z) > 0, and translation-invariant positive-semidefinite thermodynamic limits exist. At weak coupling, we control the cutoff free resolvent bubble K = freeK(J, d) (integrating |R_{ij}(s)|² with weight 2 on (d, 2d) and 1 on (2d, ∞), divided by 2π), prove interacting spin-response bounds comparing mixed correlations against the signed bubble, compare ground and Gibbs energies against the effective RKKY Hamiltonian H_K^RKKY = -(1/2)∑_{i,j} η_i η_j K_{ji} S_i·S_j with error scale E(g) = g log²(20/g) → 0, prove reflection positivity and Gaussian domination for both H_K^RKKY and a direct interacting two-time slab transfer family P(v), and derive dimer trial bounds and spectral modal inequalities. On the zero-flux honeycomb lattice at u = 0 and every fixed 0 < g ≤ 2⁻²², combining mixed infrared bounds, real-space block-to-pointwise transfer, and a kernel-verified 177-interval rational certificate proves that thermodynamic spin-correlation limits W exist and every such limit satisfies lim_{j→∞} η_i η_j W_{ij} = b with 0.0026 ≤ b ≤ 1/4 uniformly in i. On the π-flux cubic lattice, for all g, u ≥ 0 and T > 0, canonical half-filled and symmetric grand-canonical free energies in a staggered field h converge to a common bulk limit f(g, u, T, h), and the spontaneous magnetization m(g, u, T) = lim_{h↓0} [f(g, u, T, 0) - f(g, u, T, h)]/h exists in [0, 1/2]. At u = 0 and 0 < g ≤ 2⁻⁶², for all 0 < T ≤ g²/160 the zero-field grand-canonical squared staggered magnetization per site is at least 0.0004 on large tori and m(g, 0, T) ≥ 0.00012; conversely, a discrete imaginary-time Wick and auxiliary-fermion expansion yields m(g, 0, T) = 0 for T ≥ 2⁵¹g², confining T_c(g, 0) = sup{T > 0 : m(g, 0, T) > 0} to [g²/160, 2⁵¹g²] without assuming monotonicity or uniqueness of a transition. For finite repulsion 0 ≤ u ≤ 2⁻⁷⁵ and 0 < g ≤ 2⁻⁷² with 8u ≤ g, the same lower bounds 0.0004 and 0.00012 persist on 0 < T ≤ g²/160 while centered half-filled density cancellations give m(g, u, T) = 0 for T ≥ 2⁵⁹g², placing T_c(g, u) ∈ [g²/160, 2⁵⁹g²]. Throughout both weak-coupling high-temperature regimes, arbitrary bounded profiles |f_i| ≤ 1 satisfy a grand variance bound ≤ 1024 N, a sitewise Curie bound |⟨S_i^z⟩| ≤ 256 b/T for 0 < b ≤ 2²³ g T, an O(N log N) variance bound in both ensembles on large boxes, and ⟨M(f_m)²⟩/N_m² → 0. All 114 comparison targets in the Kondo namespace are proved from first principles in Lean 4.36.0 using only Lean's three standard axioms and are verified by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Electron-Mediated Néel Order and Singlet Insulator Gaps in Pure Half-Filled Kondo Lattices",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained proof of both strong-coupling Kondo singlet gaps and weak-coupling electron-mediated RKKY Néel order in half-filled spin-1/2 Kondo lattices without direct localized-spin exchange (J_H = 0). Strong-coupling gaps use a real Kirkwood-Thomas multiplet similarity transformation with exact three-point Simpson commutator identities and signed lattice symmetries; finite-volume uniqueness and strict correlation signs extend the particle-hole spin-reflection method to real-matrix occupation spaces; weak-coupling Néel order combines interacting spin-response estimates against cutoff free bubbles, coupling-path RKKY energy comparisons, reflection positivity for both the cutoff RKKY kernel and a two-time interacting slab transfer matrix, dimer lower bounds, real-space transfer, and kernel-verified rational certificates; and high-temperature absence and Curie decay use a discrete imaginary-time Wick and auxiliary-fermion expansion with centered half-filled density cancellations. The mathematical roadmap is documented in docs/Proof.md."
+    },
+    {
+      "title": "The Kondo lattice and weak antiferromagnetism",
+      "authors": [
+        "S. Doniach"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1016/0378-4363(77)90190-5",
+      "location": "Physica B+C 91, 231–234 (1977)",
+      "note": "Physical background introducing the competition between RKKY antiferromagnetism and Kondo singlet formation in the Kondo lattice; no result from this paper is assumed."
+    },
+    {
+      "title": "Total spin and antiferromagnetic correlation in the Kondo model",
+      "authors": [
+        "Shun-Qing Shen"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.53.14252",
+      "location": "Physical Review B 53, 14252–14261 (1996)",
+      "note": "Background reference for finite-volume ground-state uniqueness, singlet total spin, and staggered spin correlation signs in the half-filled Kondo lattice; here proven independently in Lean via block-matrix splitting in the real occupation basis."
+    },
+    {
+      "title": "Rigorous results for half-filled Kondo lattices",
+      "authors": [
+        "Hirokazu Tsunetsugu"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.55.3042",
+      "location": "Physical Review B 55, 3042–3045 (1997)",
+      "note": "Background reference for finite-volume ground-state uniqueness and singlet spin symmetry in half-filled bipartite Kondo lattices; no result from this paper is assumed."
+    },
+    {
+      "title": "Phase transitions in quantum spin systems with isotropic and nonisotropic interactions",
+      "authors": [
+        "Freeman J. Dyson",
+        "Elliott H. Lieb",
+        "Barry Simon"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01106729",
+      "location": "Journal of Statistical Physics 18, 335–383 (1978)",
+      "note": "Background reference for reflection positivity, Gaussian domination, and infrared bounds in quantum lattice spin systems; here the reflection inequalities for both the cutoff RKKY kernel and the two-time interacting fermionic slab transfer family are proved from first principles."
+    },
+    {
+      "title": "Existence of Néel order in some spin-1/2 Heisenberg antiferromagnets",
+      "authors": [
+        "Tom Kennedy",
+        "Elliott H. Lieb",
+        "B. Sriram Shastry"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01023854",
+      "location": "Journal of Statistical Physics 53, 1019–1030 (1988)",
+      "note": "Background reference for zero-temperature infrared bounds and sum-rule techniques in spin-1/2 lattice antiferromagnets; no result from this paper is assumed."
+    },
+    {
+      "title": "Expansions and phase transitions for the ground state of quantum Ising lattice systems",
+      "authors": [
+        "James R. Kirkwood",
+        "Lawrence E. Thomas"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01211959",
+      "location": "Communications in Mathematical Physics 88, 569–580 (1983)",
+      "note": "Background reference for Kirkwood-Thomas ground-state similarity equations; here an exact finite-volume real matrix multiplet similarity with Simpson commutator identities is proved directly for the Kondo lattice."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/cubic-bose-hubbard-bec-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization sharing the Lean 4.36.0 and Mathlib v4.36.0 dependency manifest, standalone Challenge/Solution separation, and local Lake interface diagnostic layout (scripts/Interface.lean). All mathematical definitions and proofs in Kondo/ are independent."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.str-el"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, rational certificates, verification scripts, and documentation.",
+        "prompting_notes": "The author set the physical model, formalization targets (strong-coupling Kondo singlet gaps, zero-temperature honeycomb RKKY Néel order, and finite-temperature π-flux cubic RKKY order, O(g²) thermal window, Hubbard repulsion extension, and Curie bounds with J_H = 0), and verification requirements (zero sorryAx in proofs, standard three axioms only, and dual-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "114 public theorems across 1,786 Solution modules (Solution.lean and 1,785 modules in Kondo/). Covers uniform strong-coupling insulating gaps and correlation decay at g ≥ 9 (honeycomb) and g ≥ 18 (π-flux cubic) for all u ≥ 0; finite-volume uniqueness and strict spin signs for all g > 0, u ≥ 0; zero-temperature honeycomb RKKY Néel order (b ≥ 0.0026) at u = 0, 0 < g ≤ 2⁻²²; π-flux cubic two-sided thermal transition windows T_c(g, 0) ∈ [g²/160, 2⁵¹g²] (0 < g ≤ 2⁻⁶²) and T_c(g, u) ∈ [g²/160, 2⁵⁹g²] (0 ≤ u ≤ 2⁻⁷⁵, 8u ≤ g ≤ 2⁻⁷²); and high-temperature sitewise Curie and variance bounds in both ensembles.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Kondo.exchange_split",
+        "file": "Kondo/Atom.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.singlet_sandwich",
+        "file": "Kondo/Atom.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.car",
+        "file": "Kondo/CAR.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.car_mixed",
+        "file": "Kondo/CAR.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.plaquette",
+        "file": "Kondo/Flux.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.ground_exists",
+        "file": "Kondo/Existence.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.ground_budget",
+        "file": "Kondo/Weight.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.singlet_weight",
+        "file": "Kondo/Weight.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_strong",
+        "file": "Kondo/Lattice.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_strong",
+        "file": "Kondo/Lattice.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.free_unit",
+        "file": "Kondo/Free.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.bubble_sign",
+        "file": "Kondo/Free.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.tail_integrable",
+        "file": "Kondo/Cut.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cutoff_kernel",
+        "file": "Kondo/Cut.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cutoff_spread",
+        "file": "Kondo/Spread.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_edge_lower",
+        "file": "Kondo/EdgeInt.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_edge_lower",
+        "file": "Kondo/EdgeInt.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.half_iff",
+        "file": "Kondo/Sector.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.charge_H",
+        "file": "Kondo/Spin.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.plus_H",
+        "file": "Kondo/Spin.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.total_su",
+        "file": "Kondo/Spin.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.f_sum",
+        "file": "Kondo/FSum.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.finite_both",
+        "file": "Kondo/Variance.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.uniform_both",
+        "file": "Kondo/Coarse.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_uniform",
+        "file": "Kondo/Sharp.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_uniform",
+        "file": "Kondo/Sharp.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_decay",
+        "file": "Kondo/Sharp.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_decay",
+        "file": "Kondo/Sharp.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.sectors_exist",
+        "file": "Kondo/Doping.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.charge_plateau",
+        "file": "Kondo/Plateau.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_local",
+        "file": "Kondo/Pointwise.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_local",
+        "file": "Kondo/Pointwise.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.bipartite_finite",
+        "file": "Kondo/FinLaw.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_finite",
+        "file": "Kondo/PathLaw.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_finite",
+        "file": "Kondo/PathLaw.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_bulk",
+        "file": "Kondo/Translations.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_bulk",
+        "file": "Kondo/Translations.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_variance",
+        "file": "Kondo/CellLimit.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_block_decay",
+        "file": "Kondo/BlockDecay.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.Kforce_gram",
+        "file": "Kondo/DTen.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.Kspin_gram",
+        "file": "Kondo/DTen.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.torque_gram",
+        "file": "Kondo/DTen.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.short_time",
+        "file": "Kondo/Slope.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.sharp_cut_error",
+        "file": "Kondo/ExactF.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.response_ground",
+        "file": "Kondo/MixedR.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.modes_exist",
+        "file": "Kondo/ModeTest.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.direct_ground",
+        "file": "Kondo/ModeTest.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.rkky_shift",
+        "file": "Kondo/ShiftLaw.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.rkky_near",
+        "file": "Kondo/ShiftLaw.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.rkky_ground",
+        "file": "Kondo/ShiftLaw.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.rkky_comparison",
+        "file": "Kondo/RKKYComp.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.gibbs_bound",
+        "file": "Kondo/EntropyQ.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.rkky_thermal",
+        "file": "Kondo/ThermR.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.ground_moment",
+        "file": "Kondo/MomentLaw.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.thermal_moment",
+        "file": "Kondo/MomentLaw.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.slab_recovery",
+        "file": "Kondo/SlabOperator.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_time",
+        "file": "Kondo/UnifSpin.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_frequencies",
+        "file": "Kondo/CubeTime.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_time",
+        "file": "Kondo/CubeTime.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_grand_time",
+        "file": "Kondo/CubeTime.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_grand_time",
+        "file": "Kondo/CubeTime.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_frequencies",
+        "file": "Kondo/LogPoints.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_integrals",
+        "file": "Kondo/LogPoints.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.band_integral",
+        "file": "Kondo/LogPoints.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.exchange_error_limit",
+        "file": "Kondo/QComparison.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_rkky",
+        "file": "Kondo/RKEstimate.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_rkky",
+        "file": "Kondo/RKEstimate.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_response",
+        "file": "Kondo/CrossLaw.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_response",
+        "file": "Kondo/CrossLaw.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.mirror_kernel",
+        "file": "Kondo/MirrorK.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.mirror_energy",
+        "file": "Kondo/MirrorClaim.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.mirror_rkky",
+        "file": "Kondo/ReflectKernel.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_gaussian",
+        "file": "Kondo/CubeReflect.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_measurement",
+        "file": "Kondo/MeasureLaw.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_readout",
+        "file": "Kondo/MeasPhys.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_gaussian",
+        "file": "Kondo/HoneyBend.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_readout",
+        "file": "Kondo/HoneyRead.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.dimer_lower",
+        "file": "Kondo/DimLower.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_dimer",
+        "file": "Kondo/DimResult.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_dimer",
+        "file": "Kondo/DimResult.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_modes",
+        "file": "Kondo/ModeFinal.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_modes",
+        "file": "Kondo/ModeFinal.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.physical_wall",
+        "file": "Kondo/PhysWall.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.slab_wall",
+        "file": "Kondo/SlabWall.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_slab",
+        "file": "Kondo/CubeSlab.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_mixed",
+        "file": "Kondo/CubeMixed.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_fields",
+        "file": "Kondo/HoneyFields.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_edges",
+        "file": "Kondo/HoneyEdges.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_mixed",
+        "file": "Kondo/HoneyMixed.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_distance",
+        "file": "Kondo/HoneyDistance.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_transfer",
+        "file": "Kondo/HoneyTransfer.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_infrared",
+        "file": "Kondo/HoneyInfrared.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_kernel",
+        "file": "Kondo/HoneyKernel.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_dispersion",
+        "file": "Kondo/HoneyDispersion.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_price",
+        "file": "Kondo/HoneyPrice.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.honey_neel",
+        "file": "Kondo/HoneyNeel.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_thermal_mixed",
+        "file": "Kondo/CubeWarm.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_thermal_sign",
+        "file": "Kondo/CubeSign.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_thermal_modes",
+        "file": "Kondo/CubeThermalModes.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_exchange_window",
+        "file": "Kondo/CubeExchange.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_grand_order",
+        "file": "Kondo/CubeGrandOrder.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_field_response",
+        "file": "Kondo/CubeFieldResponse.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_spontaneous",
+        "file": "Kondo/CubeSpontaneous.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_heat_bound",
+        "file": "Kondo/CubeHeatBound.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.free_thermal_wick",
+        "file": "Kondo/WickPhysical.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.occupation_bound",
+        "file": "Kondo/WickPhysical.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.free_thermal_ordered",
+        "file": "Kondo/WickOrderedAll.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_thermal_scale",
+        "file": "Kondo/CubeThermalScale.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_hubbard_order",
+        "file": "Kondo/RepOrder.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.thermal_occupation_bound",
+        "file": "Kondo/NoisePhysical.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_hubbard_scale",
+        "file": "Kondo/QuartScale.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_hubbard_window",
+        "file": "Kondo/BridgeWindow.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_curie_bound",
+        "file": "Kondo/SquareCurie.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kondo.cube_thermal_sharp",
+        "file": "Kondo/SquareCurie.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "States (State) are formalized as normalized real-symmetric positive linear functionals on real matrices in the occupation basis, corresponding to the restriction of quantum density-matrix states to real observables (all model Hamiltonians, spin correlations, and order parameters have real entries). The on-site Hubbard term uses the particle-hole symmetric convention u(n_i - 1)²/2 = u(n_{i↑} - 1/2)(n_{i↓} - 1/2) + u/4, differing from u n_{i↑} n_{i↓} only by chemical-potential and constant shifts. Several helper definitions rely on Lean/Mathlib totalization outside their intended domains (division by zero returning 0 in expect, loss, meanSinglet, meanChargeSq, meanTriplet, meanSq, smear, Readout.surplus, Readout.price, and the modal cost function; Real.sqrt returning 0 on nonpositive arguments; Ring.inverse returning 0 on singular matrices; Bochner integrals returning 0 if non-integrable; and sInf/sSup/limUnder default values); every public theorem supplies the domain hypotheses and proves existence, invertibility, integrability, convergence, or nonempty boundedness explicitly (such as ground_exists, free_unit, tail_integrable, cube_spontaneous, and cube_heat_bound). The strong-coupling spatial decay theorems prove square summability (∑_j W_{ij}² ≤ g/(16d)) and vanishing at infinity rather than an exponential decay rate. The free exchange kernel uses a positive frequency cutoff d > 0 (e.g. d = g/20). On the π-flux cubic lattice, cubeTc g u is defined as the supremum of strictly positive temperatures with positive right-hand spontaneous magnetization, without assuming monotonicity or uniqueness of a critical temperature; the repulsive regime requires 8u ≤ g ≤ 2⁻⁷², leaving open the limit g → 0 at fixed u > 0. Honeycomb weak-coupling Néel order is proved at u = 0 for 0 < g ≤ 2⁻²², leaving open the location and number of transitions between weak and strong coupling. Axioms.lean invokes #print axioms on all 114 public theorems and 168 named declarations (160 of the 173 listed definitions plus all 8 type abbreviations), while scripts/Interface.lean audits all 15,501 kernel declarations in Solution and all 181 named model declarations, and lake comparator independently checks all 114 theorems and 173 definitions in comparator.json."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Locally verified on x86-64 Linux with Lean 4.36.0 (default kernel) and pinned con-ron (--jobs=2 --verified, 79,244 declarations accepted), plus offline PalomarSubmission static checks. No independent third-party peer review or Palomar Registry acceptance is claimed."
+  },
+  "alignment": {
+    "targets": [
+      "Kondo.exchange_split",
+      "Kondo.singlet_sandwich",
+      "Kondo.car",
+      "Kondo.car_mixed",
+      "Kondo.plaquette",
+      "Kondo.ground_exists",
+      "Kondo.ground_budget",
+      "Kondo.singlet_weight",
+      "Kondo.honey_strong",
+      "Kondo.cube_strong",
+      "Kondo.free_unit",
+      "Kondo.bubble_sign",
+      "Kondo.tail_integrable",
+      "Kondo.cutoff_kernel",
+      "Kondo.cutoff_spread",
+      "Kondo.honey_edge_lower",
+      "Kondo.cube_edge_lower",
+      "Kondo.half_iff",
+      "Kondo.charge_H",
+      "Kondo.plus_H",
+      "Kondo.total_su",
+      "Kondo.f_sum",
+      "Kondo.finite_both",
+      "Kondo.uniform_both",
+      "Kondo.honey_uniform",
+      "Kondo.cube_uniform",
+      "Kondo.honey_decay",
+      "Kondo.cube_decay",
+      "Kondo.sectors_exist",
+      "Kondo.charge_plateau",
+      "Kondo.honey_local",
+      "Kondo.cube_local",
+      "Kondo.bipartite_finite",
+      "Kondo.honey_finite",
+      "Kondo.cube_finite",
+      "Kondo.honey_bulk",
+      "Kondo.cube_bulk",
+      "Kondo.honey_variance",
+      "Kondo.honey_block_decay",
+      "Kondo.Kforce_gram",
+      "Kondo.Kspin_gram",
+      "Kondo.torque_gram",
+      "Kondo.short_time",
+      "Kondo.sharp_cut_error",
+      "Kondo.response_ground",
+      "Kondo.modes_exist",
+      "Kondo.direct_ground",
+      "Kondo.rkky_shift",
+      "Kondo.rkky_near",
+      "Kondo.rkky_ground",
+      "Kondo.rkky_comparison",
+      "Kondo.gibbs_bound",
+      "Kondo.rkky_thermal",
+      "Kondo.ground_moment",
+      "Kondo.thermal_moment",
+      "Kondo.slab_recovery",
+      "Kondo.honey_time",
+      "Kondo.cube_frequencies",
+      "Kondo.cube_time",
+      "Kondo.cube_grand_time",
+      "Kondo.honey_grand_time",
+      "Kondo.honey_frequencies",
+      "Kondo.cube_integrals",
+      "Kondo.band_integral",
+      "Kondo.exchange_error_limit",
+      "Kondo.honey_rkky",
+      "Kondo.cube_rkky",
+      "Kondo.honey_response",
+      "Kondo.cube_response",
+      "Kondo.mirror_kernel",
+      "Kondo.mirror_energy",
+      "Kondo.mirror_rkky",
+      "Kondo.cube_gaussian",
+      "Kondo.cube_measurement",
+      "Kondo.cube_readout",
+      "Kondo.honey_gaussian",
+      "Kondo.honey_readout",
+      "Kondo.dimer_lower",
+      "Kondo.honey_dimer",
+      "Kondo.cube_dimer",
+      "Kondo.honey_modes",
+      "Kondo.cube_modes",
+      "Kondo.physical_wall",
+      "Kondo.slab_wall",
+      "Kondo.cube_slab",
+      "Kondo.cube_mixed",
+      "Kondo.honey_fields",
+      "Kondo.honey_edges",
+      "Kondo.honey_mixed",
+      "Kondo.honey_distance",
+      "Kondo.honey_transfer",
+      "Kondo.honey_infrared",
+      "Kondo.honey_kernel",
+      "Kondo.honey_dispersion",
+      "Kondo.honey_price",
+      "Kondo.honey_neel",
+      "Kondo.cube_thermal_mixed",
+      "Kondo.cube_thermal_sign",
+      "Kondo.cube_thermal_modes",
+      "Kondo.cube_exchange_window",
+      "Kondo.cube_grand_order",
+      "Kondo.cube_field_response",
+      "Kondo.cube_spontaneous",
+      "Kondo.cube_heat_bound",
+      "Kondo.free_thermal_wick",
+      "Kondo.occupation_bound",
+      "Kondo.free_thermal_ordered",
+      "Kondo.cube_thermal_scale",
+      "Kondo.cube_hubbard_order",
+      "Kondo.thermal_occupation_bound",
+      "Kondo.cube_hubbard_scale",
+      "Kondo.cube_hubbard_window",
+      "Kondo.cube_curie_bound",
+      "Kondo.cube_thermal_sharp"
+    ]
+  }
+}

@@ -1,0 +1,2385 @@
+lean9-run profile acquired after 0.0s
+MemoryMax 34359738368
+cpu.max 1600000 100000
+Independent clean source snapshot, empty project build directory
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       484G  337G  147G  70% /
+Sat Dec 26 10:29:27 UTC 2026
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /opt/palomar/bin/con-ron
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+1b5b25eb0c04df14fa086430111ff421bfa7cdc0d3fc6ce930187fccc9762535  lakefile.toml
+8e5f922695bd53cf1e1caba35c8f6bc3afa0506046926354d0e56fec93dac6e2  lake-manifest.json
+e1ef5df4d9baa52bbfcea6f893f9d3405ecc9a335f52ddb7ca16723e0932da4c  Challenge.lean
+55fe6c223a565790af9f6d42164315bf38b39eac794708c27f6654404a1bf387  Solution.lean
+b3aee68d3939ec9a4adc7ad739d449c502e261d4f3c465f27ed8c8d7c34b67ab  comparator.json
+8f7d583c6c5faaf23aeaea94f8c4c21f802c37d0fca838b0d5560acec6bd2edf  -
+  990 73050 Challenge.lean
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Lean threads 1
+1785 Kondo modules, graph acyclic, 0 outside Solution
+⚠ [18249/18276] Built Challenge (6.2s)
+warning: Challenge.lean:90:8: declaration uses `sorry`
+warning: Challenge.lean:93:8: declaration uses `sorry`
+warning: Challenge.lean:97:8: declaration uses `sorry`
+warning: Challenge.lean:100:8: declaration uses `sorry`
+warning: Challenge.lean:105:8: declaration uses `sorry`
+warning: Challenge.lean:109:8: declaration uses `sorry`
+warning: Challenge.lean:112:8: declaration uses `sorry`
+warning: Challenge.lean:118:8: declaration uses `sorry`
+warning: Challenge.lean:123:8: declaration uses `sorry`
+warning: Challenge.lean:130:8: declaration uses `sorry`
+warning: Challenge.lean:147:8: declaration uses `sorry`
+warning: Challenge.lean:149:8: declaration uses `sorry`
+warning: Challenge.lean:151:8: declaration uses `sorry`
+warning: Challenge.lean:153:8: declaration uses `sorry`
+warning: Challenge.lean:159:8: declaration uses `sorry`
+warning: Challenge.lean:162:8: declaration uses `sorry`
+warning: Challenge.lean:164:8: declaration uses `sorry`
+warning: Challenge.lean:167:8: declaration uses `sorry`
+warning: Challenge.lean:168:8: declaration uses `sorry`
+warning: Challenge.lean:170:8: declaration uses `sorry`
+warning: Challenge.lean:172:8: declaration uses `sorry`
+warning: Challenge.lean:175:8: declaration uses `sorry`
+warning: Challenge.lean:180:8: declaration uses `sorry`
+warning: Challenge.lean:189:8: declaration uses `sorry`
+warning: Challenge.lean:196:8: declaration uses `sorry`
+warning: Challenge.lean:198:8: declaration uses `sorry`
+warning: Challenge.lean:213:8: declaration uses `sorry`
+warning: Challenge.lean:215:8: declaration uses `sorry`
+warning: Challenge.lean:217:8: declaration uses `sorry`
+warning: Challenge.lean:221:8: declaration uses `sorry`
+warning: Challenge.lean:229:8: declaration uses `sorry`
+warning: Challenge.lean:232:8: declaration uses `sorry`
+warning: Challenge.lean:243:8: declaration uses `sorry`
+warning: Challenge.lean:246:8: declaration uses `sorry`
+warning: Challenge.lean:248:8: declaration uses `sorry`
+warning: Challenge.lean:258:8: declaration uses `sorry`
+warning: Challenge.lean:264:8: declaration uses `sorry`
+warning: Challenge.lean:277:8: declaration uses `sorry`
+warning: Challenge.lean:281:8: declaration uses `sorry`
+warning: Challenge.lean:293:8: declaration uses `sorry`
+warning: Challenge.lean:294:8: declaration uses `sorry`
+warning: Challenge.lean:295:8: declaration uses `sorry`
+warning: Challenge.lean:296:8: declaration uses `sorry`
+warning: Challenge.lean:308:8: declaration uses `sorry`
+warning: Challenge.lean:329:8: declaration uses `sorry`
+warning: Challenge.lean:359:8: declaration uses `sorry`
+warning: Challenge.lean:361:8: declaration uses `sorry`
+warning: Challenge.lean:393:8: declaration uses `sorry`
+warning: Challenge.lean:399:8: declaration uses `sorry`
+warning: Challenge.lean:405:8: declaration uses `sorry`
+warning: Challenge.lean:412:8: declaration uses `sorry`
+warning: Challenge.lean:432:8: declaration uses `sorry`
+warning: Challenge.lean:441:8: declaration uses `sorry`
+warning: Challenge.lean:452:8: declaration uses `sorry`
+warning: Challenge.lean:458:8: declaration uses `sorry`
+warning: Challenge.lean:478:8: declaration uses `sorry`
+warning: Challenge.lean:489:8: declaration uses `sorry`
+warning: Challenge.lean:492:8: declaration uses `sorry`
+warning: Challenge.lean:494:8: declaration uses `sorry`
+warning: Challenge.lean:497:8: declaration uses `sorry`
+warning: Challenge.lean:501:8: declaration uses `sorry`
+warning: Challenge.lean:505:8: declaration uses `sorry`
+warning: Challenge.lean:510:8: declaration uses `sorry`
+warning: Challenge.lean:514:8: declaration uses `sorry`
+warning: Challenge.lean:528:8: declaration uses `sorry`
+warning: Challenge.lean:529:8: declaration uses `sorry`
+warning: Challenge.lean:531:8: declaration uses `sorry`
+warning: Challenge.lean:546:8: declaration uses `sorry`
+warning: Challenge.lean:548:8: declaration uses `sorry`
+warning: Challenge.lean:550:8: declaration uses `sorry`
+warning: Challenge.lean:557:8: declaration uses `sorry`
+warning: Challenge.lean:563:8: declaration uses `sorry`
+warning: Challenge.lean:574:8: declaration uses `sorry`
+warning: Challenge.lean:589:8: declaration uses `sorry`
+warning: Challenge.lean:594:8: declaration uses `sorry`
+warning: Challenge.lean:603:8: declaration uses `sorry`
+warning: Challenge.lean:608:8: declaration uses `sorry`
+warning: Challenge.lean:619:8: declaration uses `sorry`
+warning: Challenge.lean:625:8: declaration uses `sorry`
+warning: Challenge.lean:631:8: declaration uses `sorry`
+warning: Challenge.lean:662:8: declaration uses `sorry`
+warning: Challenge.lean:666:8: declaration uses `sorry`
+warning: Challenge.lean:681:8: declaration uses `sorry`
+warning: Challenge.lean:691:8: declaration uses `sorry`
+warning: Challenge.lean:719:8: declaration uses `sorry`
+warning: Challenge.lean:727:8: declaration uses `sorry`
+warning: Challenge.lean:737:8: declaration uses `sorry`
+warning: Challenge.lean:748:8: declaration uses `sorry`
+warning: Challenge.lean:760:8: declaration uses `sorry`
+warning: Challenge.lean:764:8: declaration uses `sorry`
+warning: Challenge.lean:771:8: declaration uses `sorry`
+warning: Challenge.lean:780:8: declaration uses `sorry`
+warning: Challenge.lean:803:8: declaration uses `sorry`
+warning: Challenge.lean:809:8: declaration uses `sorry`
+warning: Challenge.lean:823:8: declaration uses `sorry`
+warning: Challenge.lean:838:8: declaration uses `sorry`
+warning: Challenge.lean:850:8: declaration uses `sorry`
+warning: Challenge.lean:853:8: declaration uses `sorry`
+warning: Challenge.lean:857:8: declaration uses `sorry`
+warning: Challenge.lean:866:8: declaration uses `sorry`
+warning: Challenge.lean:874:8: declaration uses `sorry`
+warning: Challenge.lean:878:8: declaration uses `sorry`
+warning: Challenge.lean:889:8: declaration uses `sorry`
+warning: Challenge.lean:896:8: declaration uses `sorry`
+warning: Challenge.lean:916:8: declaration uses `sorry`
+warning: Challenge.lean:925:8: declaration uses `sorry`
+warning: Challenge.lean:935:8: declaration uses `sorry`
+warning: Challenge.lean:943:8: declaration uses `sorry`
+warning: Challenge.lean:945:8: declaration uses `sorry`
+warning: Challenge.lean:951:8: declaration uses `sorry`
+warning: Challenge.lean:961:8: declaration uses `sorry`
+warning: Challenge.lean:966:8: declaration uses `sorry`
+warning: Challenge.lean:971:8: declaration uses `sorry`
+warning: Challenge.lean:987:8: declaration uses `sorry`
+✔ [18252/18282] Built Kondo.Model (2.2s)
+✔ [18254/18282] Built Kondo.Atom (4.3s)
+✔ [18255/18282] Built Kondo.Lift (2.1s)
+✔ [18258/18282] Built Kondo.Geometry (2.5s)
+✔ [18260/18282] Built Kondo.CAR (2.3s)
+✔ [18262/18282] Built Kondo.Flux (2.5s)
+✔ [18264/18282] Built Kondo.Projectors (2.6s)
+✔ [18266/18296] Built Kondo.Majorana (2.5s)
+✔ [18268/18296] Built Kondo.Bath (2.5s)
+✔ [18270/18296] Built Kondo.Free (2.3s)
+✔ [18272/18296] Built Kondo.Star (3.0s)
+✔ [18274/18296] Built Kondo.FreeBound (2.5s)
+✔ [18276/18296] Built Kondo.Energy (3.2s)
+✔ [18278/18296] Built Kondo.Cut (2.4s)
+✔ [18280/18296] Built Kondo.Vacuum (2.7s)
+✔ [18282/18296] Built Kondo.Color (1.9s)
+✔ [18284/18296] Built Kondo.Existence (2.3s)
+✔ [18286/18296] Built Kondo.Spread (2.4s)
+✔ [18288/18296] Built Kondo.Weight (2.8s)
+✔ [18290/18296] Built Kondo.Edge (2.4s)
+✔ [18292/18296] Built Kondo.Lattice (2.8s)
+✔ [18294/18306] Built Kondo.EdgeInt (2.5s)
+✔ [18296/18318] Built Kondo.Tensor (2.2s)
+✔ [18298/18318] Built Kondo.Block (2.3s)
+✔ [18300/18318] Built Kondo.Quanta (2.4s)
+✔ [18301/18318] Built Kondo.Graded (2.2s)
+✔ [18304/18318] Built Kondo.BaseVac (3.0s)
+✔ [18305/18346] Built Kondo.Rotate (2.7s)
+✔ [18308/18346] Built Kondo.Sector (2.5s)
+✔ [18309/18364] Built Kondo.RPart (2.3s)
+✔ [18312/18364] Built Kondo.Spectrum (2.4s)
+✔ [18313/18368] Built Kondo.Word (2.2s)
+✔ [18316/18368] Built Kondo.Separation (2.2s)
+✔ [18317/18368] Built Kondo.Comm (2.1s)
+✔ [18318/18370] Built Kondo.Empty (2.2s)
+✔ [18322/18382] Built Kondo.Spin (3.2s)
+✔ [18323/18388] Built Kondo.Excite (2.1s)
+✔ [18326/18388] Built Kondo.Shift (2.0s)
+✔ [18327/18388] Built Kondo.Zero (2.0s)
+✔ [18329/18396] Built Kondo.Separate (2.1s)
+✔ [18332/18396] Built Kondo.Field (3.2s)
+✔ [18333/18396] Built Kondo.Simple (2.2s)
+✔ [18336/18396] Built Kondo.FSum (2.6s)
+✔ [18337/18396] Built Kondo.Column (2.4s)
+✔ [18340/18402] Built Kondo.Cert (2.1s)
+✔ [18342/18402] Built Kondo.Pure (2.2s)
+✔ [18344/18406] Built Kondo.Finite (2.9s)
+✔ [18346/18406] Built Kondo.Inside (2.3s)
+✔ [18348/18416] Built Kondo.Variance (2.2s)
+✔ [18350/18422] Built Kondo.Gram (2.3s)
+✔ [18352/18422] Built Kondo.Synthesize (2.3s)
+✔ [18354/18422] Built Kondo.Product (2.3s)
+✔ [18356/18422] Built Kondo.EigenOp (2.2s)
+✔ [18357/18422] Built Kondo.Dress (2.7s)
+✔ [18360/18422] Built Kondo.Cluster (2.1s)
+✔ [18362/18422] Built Kondo.Sign (2.3s)
+✔ [18364/18422] Built Kondo.Even (2.1s)
+✔ [18366/18422] Built Kondo.Transform (2.2s)
+✔ [18368/18422] Built Kondo.Norm (2.1s)
+✔ [18370/18422] Built Kondo.Control (2.3s)
+✔ [18371/18422] Built Kondo.Penalty (2.5s)
+✔ [18374/18422] Built Kondo.Channels (2.6s)
+✔ [18375/18422] Built Kondo.Quotient (2.4s)
+✔ [18378/18422] Built Kondo.Bond (2.2s)
+✔ [18379/18422] Built Kondo.LiftGap (2.5s)
+✔ [18382/18422] Built Kondo.KTGap (2.4s)
+✔ [18384/18422] Built Kondo.Generator (2.0s)
+✔ [18386/18422] Built Kondo.Internal (2.0s)
+✔ [18388/18422] Built Kondo.Locality (2.0s)
+✔ [18390/18422] Built Kondo.Roots (2.1s)
+✔ [18392/18422] Built Kondo.Mass (2.2s)
+✔ [18394/18422] Built Kondo.Response (2.1s)
+✔ [18395/18422] Built Kondo.Incidence (2.1s)
+✔ [18396/18474] Built Kondo.SmallBox (2.1s)
+✔ [18400/18474] Built Kondo.Simpson (3.0s)
+✔ [18401/18474] Built Kondo.Twist (2.3s)
+✔ [18402/18482] Built Kondo.LocalColumn (2.3s)
+✔ [18406/18482] Built Kondo.PSDR (2.2s)
+✔ [18408/18482] Built Kondo.Difference (2.1s)
+✔ [18409/18482] Built Kondo.Rewire (2.0s)
+✔ [18410/18490] Built Kondo.Incident (2.4s)
+✔ [18414/18490] Built Kondo.Folding (2.1s)
+✔ [18415/18490] Built Kondo.SelfMap (2.1s)
+✔ [18418/18496] Built Kondo.Relocate (2.1s)
+✔ [18420/18496] Built Kondo.Weave (2.1s)
+✔ [18421/18496] Built Kondo.Shrink (2.0s)
+✔ [18424/18496] Built Kondo.Flatten (1.9s)
+✔ [18425/18496] Built Kondo.Topology (2.3s)
+✔ [18428/18496] Built Kondo.Dictionary (2.8s)
+✔ [18429/18496] Built Kondo.Solve (2.1s)
+✔ [18432/18496] Built Kondo.Modes (2.1s)
+✔ [18433/18496] Built Kondo.Coarse (1.0s)
+✔ [18436/18496] Built Kondo.Bridge (2.1s)
+✔ [18437/18496] Built Kondo.Motion (2.1s)
+✔ [18438/18496] Built Kondo.SpinTail (1.9s)
+✔ [18439/18496] Built Kondo.Doping (2.1s)
+✔ [18444/18496] Built Kondo.Adjoints (2.1s)
+✔ [18445/18496] Built Kondo.Orbit (2.0s)
+✔ [18446/18496] Built Kondo.Plateau (2.4s)
+✔ [18450/18496] Built Kondo.OneColor (2.8s)
+✔ [18451/18496] Built Kondo.GaugeMove (2.1s)
+✔ [18453/18496] Built Kondo.HoneyOrbit (2.8s)
+✔ [18456/18496] Built Kondo.Panels (2.6s)
+✔ [18458/18496] Built Kondo.CubeOrbit (2.1s)
+✔ [18460/18496] Built Kondo.Amp (2.0s)
+✔ [18462/18496] Built Kondo.Floor (2.1s)
+✔ [18464/18496] Built Kondo.Positive (1.0s)
+✔ [18466/18496] Built Kondo.Nullity (2.0s)
+✔ [18468/18496] Built Kondo.Mask (2.2s)
+✔ [18470/18496] Built Kondo.Faithful (2.0s)
+✔ [18472/18508] Built Kondo.Route (2.1s)
+✔ [18474/18508] Built Kondo.Balance (2.1s)
+✔ [18476/18508] Built Kondo.Equivariance (2.4s)
+✔ [18478/18508] Built Kondo.Center (2.1s)
+✔ [18480/18508] Built Kondo.Invariance (2.2s)
+✔ [18482/18508] Built Kondo.Witness (2.0s)
+✔ [18484/18508] Built Kondo.Multiplet (2.1s)
+✔ [18486/18508] Built Kondo.Ladder (2.6s)
+✔ [18488/18508] Built Kondo.Tariff (5.7s)
+✔ [18490/18508] Built Kondo.Descent (2.4s)
+✔ [18492/18508] Built Kondo.Interval (2.5s)
+✔ [18494/18508] Built Kondo.LevelGap (2.5s)
+✔ [18496/18508] Built Kondo.Budget (2.3s)
+✔ [18498/18508] Built Kondo.StrictGram (2.1s)
+✔ [18500/18508] Built Kondo.Staggered (2.4s)
+✔ [18502/18512] Built Kondo.TwoPoint (2.0s)
+✔ [18504/18534] Built Kondo.FinLaw (1.0s)
+✔ [18506/18542] Built Kondo.WeightedGen (2.1s)
+✔ [18508/18542] Built Kondo.PathLaw (1.0s)
+✔ [18510/18552] Built Kondo.Average (2.1s)
+✔ [18512/18596] Built Kondo.EtaSpin (2.5s)
+✔ [18514/18606] Built Kondo.Rotations (2.0s)
+✔ [18516/18630] Built Kondo.Cyclic (2.5s)
+✔ [18518/18630] Built Kondo.MaxMix (2.1s)
+✔ [18520/18630] Built Kondo.Bulk (1.9s)
+✔ [18522/18630] Built Kondo.Marginal (2.2s)
+✔ [18524/18630] Built Kondo.Reduction (1.8s)
+✔ [18526/18630] Built Kondo.MajPair (9.6s)
+✔ [18528/18648] Built Kondo.PairGram (2.4s)
+✔ [18530/18648] Built Kondo.LegInput (3.5s)
+✔ [18532/18648] Built Kondo.Dirac (2.6s)
+✔ [18534/18648] Built Kondo.Duo (2.1s)
+✔ [18536/18648] Built Kondo.Quadratic (2.3s)
+✔ [18537/18648] Built Kondo.Frame (2.4s)
+✔ [18540/18648] Built Kondo.Overlap (2.2s)
+✔ [18542/18648] Built Kondo.SpinFrame (2.3s)
+✔ [18543/18648] Built Kondo.ChargeFrame (2.4s)
+✔ [18546/18648] Built Kondo.Occupy (2.3s)
+✔ [18548/18648] Built Kondo.Species (2.8s)
+✔ [18550/18648] Built Kondo.Range (2.3s)
+✔ [18552/18648] Built Kondo.RankPair (2.4s)
+✔ [18554/18648] Built Kondo.Mixed (2.3s)
+✔ [18555/18648] Built Kondo.GramTrip (2.4s)
+✔ [18558/18648] Built Kondo.Scatter (2.0s)
+✔ [18560/18648] Built Kondo.Periphery (2.3s)
+✔ [18562/18648] Built Kondo.Cover (2.0s)
+✔ [18564/18648] Built Kondo.ChargeCost (2.0s)
+✔ [18566/18648] Built Kondo.FreePair (2.4s)
+✔ [18568/18648] Built Kondo.MixCharge (2.5s)
+✔ [18570/18648] Built Kondo.Shares (2.5s)
+✔ [18572/18648] Built Kondo.QQPrice (2.3s)
+✔ [18574/18648] Built Kondo.Tangent (2.9s)
+✔ [18576/18648] Built Kondo.Fan (2.3s)
+✔ [18578/18648] Built Kondo.Bundles (2.3s)
+✔ [18580/18648] Built Kondo.Endpoints (2.1s)
+✔ [18582/18648] Built Kondo.Window (2.2s)
+✔ [18584/18648] Built Kondo.PostCost (2.0s)
+✔ [18586/18648] Built Kondo.Collect (1.9s)
+✔ [18588/18660] Built Kondo.Omit (2.2s)
+✔ [18590/18660] Built Kondo.QuotientCost (2.3s)
+✔ [18592/18660] Built Kondo.Eom (2.2s)
+✔ [18594/18660] Built Kondo.Dipole (1.0s)
+✔ [18596/18660] Built Kondo.LegSplit (3.7s)
+✔ [18598/18660] Built Kondo.Seed (2.2s)
+✔ [18600/18662] Built Kondo.LegMixed (1.9s)
+✔ [18602/18662] Built Kondo.SeedCost (2.2s)
+✔ [18604/18680] Built Kondo.Levels (2.2s)
+✔ [18606/18680] Built Kondo.ReturnTrip (2.3s)
+✔ [18607/18680] Built Kondo.SeedBall (2.4s)
+✔ [18610/18680] Built Kondo.Transitions (2.2s)
+✔ [18612/18680] Built Kondo.Retention (2.2s)
+✔ [18614/18680] Built Kondo.Fermi (1.9s)
+✔ [18615/18680] Built Kondo.Resid (2.1s)
+✔ [18616/18680] Built Kondo.L2 (1.9s)
+✔ [18620/18680] Built Kondo.Setup (1.0s)
+✔ [18622/18680] Built Kondo.Equal (1.0s)
+✔ [18624/18682] Built Kondo.Error (2.0s)
+✔ [18626/18682] Built Kondo.PoleTail (2.1s)
+✔ [18628/18682] Built Kondo.Inward (2.1s)
+✔ [18630/18682] Built Kondo.DTen (5.7s)
+✔ [18632/18690] Built Kondo.SharpF (2.4s)
+✔ [18634/18690] Built Kondo.Sharp (1.8s)
+✔ [18636/18690] Built Kondo.Eline (1.8s)
+✔ [18637/18692] Built Kondo.CutFermi (2.0s)
+✔ [18640/18692] Built Kondo.Pointwise (2.1s)
+✔ [18642/18698] Built Kondo.BDiag (1.9s)
+✔ [18643/18714] Built Kondo.ColGram (2.2s)
+✔ [18644/18722] Built Kondo.WindowF (2.2s)
+✔ [18648/18740] Built Kondo.Magnet (1.9s)
+✔ [18650/18740] Built Kondo.SplitNorm (2.0s)
+✔ [18651/18740] Built Kondo.Ensemble (2.0s)
+✔ [18652/18740] Built Kondo.ExactF (2.4s)
+✔ [18653/18740] Built Kondo.Slope (2.1s)
+✔ [18658/18782] Built Kondo.Translations (1.9s)
+✔ [18660/18788] Built Kondo.Price (2.9s)
+✔ [18661/18788] Built Kondo.SpecTail (2.0s)
+✔ [18664/18788] Built Kondo.Plane (2.1s)
+✔ [18666/18788] Built Kondo.CutLow (1.9s)
+✔ [18667/18788] Built Kondo.TailOrder (2.2s)
+✔ [18670/18790] Built Kondo.Walk2 (2.3s)
+✔ [18672/18790] Built Kondo.LiftR (2.1s)
+✔ [18674/18814] Built Kondo.MeanLimit (2.0s)
+✔ [18676/18822] Built Kondo.JGram (2.1s)
+✔ [18678/18822] Built Kondo.Dyadic (2.1s)
+✔ [18679/18828] Built Kondo.Cell (2.4s)
+✔ [18682/18828] Built Kondo.FactorBound (2.1s)
+✔ [18684/18828] Built Kondo.Tail2 (2.2s)
+✔ [18685/18828] Built Kondo.CellLimit (1.0s)
+✔ [18688/18828] Built Kondo.SourceSplit (2.8s)
+✔ [18690/18828] Built Kondo.Test2 (2.0s)
+✔ [18691/18828] Built Kondo.Profiles (1.9s)
+✔ [18694/18828] Built Kondo.ForceBound (2.0s)
+✔ [18696/18828] Built Kondo.TransVanish (1.8s)
+✔ [18698/18828] Built Kondo.Strength (1.9s)
+✔ [18700/18828] Built Kondo.Unif2 (2.4s)
+✔ [18702/18828] Built Kondo.MainTerm (2.3s)
+✔ [18704/18828] Built Kondo.Edge2 (2.3s)
+✔ [18706/18828] Built Kondo.PointChi (2.3s)
+✔ [18708/18828] Built Kondo.Cohere (2.2s)
+✔ [18710/18828] Built Kondo.LowMix (2.4s)
+✔ [18712/18828] Built Kondo.Transfer (1.8s)
+✔ [18714/18828] Built Kondo.MixedR (2.1s)
+✔ [18716/18828] Built Kondo.BlockDecay (1.0s)
+✔ [18718/18828] Built Kondo.RealVec (2.0s)
+✔ [18720/18828] Built Kondo.FlowFTC (1.0s)
+✔ [18721/18866] Built Kondo.Damp (1.9s)
+✔ [18724/18874] Built Kondo.FlowEq (1.0s)
+✔ [18726/18874] Built Kondo.FlowBound (1.8s)
+✔ [18728/18874] Built Kondo.Bands (2.0s)
+✔ [18730/18874] Built Kondo.TwoGates (1.9s)
+✔ [18732/18874] Built Kondo.Bare (1.9s)
+✔ [18734/18874] Built Kondo.GateLeg (1.9s)
+✔ [18736/18874] Built Kondo.AmpLeg (1.9s)
+✔ [18738/18874] Built Kondo.FlipLeg (2.9s)
+✔ [18739/18874] Built Kondo.Packet (2.2s)
+✔ [18742/18874] Built Kondo.PatchTest (1.0s)
+✔ [18744/18874] Built Kondo.PatchLeg (1.9s)
+✔ [18746/18874] Built Kondo.Means (2.5s)
+✔ [18748/18914] Built Kondo.Quiet (2.9s)
+✔ [18750/18922] Built Kondo.LegLocal (2.5s)
+✔ [18752/18922] Built Kondo.RotateLeg (2.3s)
+✔ [18754/18922] Built Kondo.DirectR (2.1s)
+✔ [18756/18922] Built Kondo.ModeTest (2.0s)
+✔ [18758/18932] Built Kondo.Cap (2.3s)
+✔ [18760/18940] Built Kondo.CapState (1.9s)
+✔ [18762/18940] Built Kondo.SpinPair (1.8s)
+✔ [18764/18940] Built Kondo.ProductZ (2.0s)
+✔ [18765/18940] Built Kondo.SpinAxis (2.2s)
+✔ [18768/18940] Built Kondo.RKKY (2.0s)
+✔ [18770/18940] Built Kondo.AuxSpin (1.9s)
+✔ [18772/18940] Built Kondo.AuxForce (2.1s)
+✔ [18774/18940] Built Kondo.AuxLine (1.0s)
+✔ [18776/18940] Built Kondo.ReplaceK (1.9s)
+✔ [18777/18958] Built Kondo.SideMin (1.9s)
+✔ [18780/18963] Built Kondo.Envelop (2.3s)
+✔ [18782/18964] Built Kondo.AbsMin (1.0s)
+✔ [18784/18964] Built Kondo.Parabola (2.2s)
+✔ [18785/18964] Built Kondo.Freeze (2.1s)
+✔ [18786/18964] Built Kondo.EigenMin (2.1s)
+✔ [18790/18964] Built Kondo.PathDelta (1.9s)
+✔ [18791/18984] Built Kondo.OnSpin (2.2s)
+✔ [18794/18984] Built Kondo.SlopeWork (2.1s)
+✔ [18795/18984] Built Kondo.JointMin (2.0s)
+✔ [18798/18984] Built Kondo.Admissible (1.9s)
+✔ [18800/18984] Built Kondo.Rates (2.1s)
+✔ [18802/18984] Built Kondo.ShiftLaw (1.9s)
+✔ [18804/18984] Built Kondo.FixedRate (2.1s)
+✔ [18806/19010] Built Kondo.RKKYComp (1.8s)
+✔ [18808/19010] Built Kondo.HalfC (1.9s)
+✔ [18810/19018] Built Kondo.Boltz (2.0s)
+✔ [18812/19018] Built Kondo.BasisQ (1.9s)
+✔ [18814/19018] Built Kondo.FreeEntropy (1.0s)
+✔ [18815/19018] Built Kondo.GibbsQ (1.0s)
+✔ [18818/19018] Built Kondo.EntropyQ (1.0s)
+✔ [18820/19018] Built Kondo.ThermR (2.0s)
+✔ [18822/19032] Built Kondo.SpinWard (2.4s)
+✔ [18824/19032] Built Kondo.NeelTest (2.2s)
+✔ [18826/19032] Built Kondo.GreenBlock (2.1s)
+✔ [18828/19032] Built Kondo.MomentLaw (2.1s)
+✔ [18830/19032] Built Kondo.SignedBlock (2.0s)
+✔ [18832/19032] Built Kondo.TwoPoles (2.4s)
+✔ [18833/19032] Built Kondo.SumIso (2.1s)
+✔ [18836/19032] Built Kondo.Reflected (2.1s)
+✔ [18838/19032] Built Kondo.CrossFreq (1.9s)
+✔ [18839/19032] Built Kondo.Slow (1.9s)
+✔ [18842/19032] Built Kondo.BubblePSD (1.9s)
+✔ [18844/19032] Built Kondo.OffCut (2.0s)
+✔ [18845/19032] Built Kondo.SlowSpin (1.8s)
+✔ [18848/19040] Built Kondo.PSDInt (1.8s)
+✔ [18850/19040] Built Kondo.OffDirect (2.1s)
+✔ [18851/19040] Built Kondo.HopCap (2.2s)
+✔ [18854/19040] Built Kondo.MirrorK (1.9s)
+✔ [18856/19040] Built Kondo.PolarBlock (2.2s)
+✔ [18858/19040] Built Kondo.Confined (1.9s)
+✔ [18860/19068] Built Kondo.SignedCov (1.9s)
+✔ [18862/19068] Built Kondo.PolarTrace (1.9s)
+✔ [18864/19068] Built Kondo.HPieces (2.1s)
+✔ [18866/19068] Built Kondo.CrossGram (1.9s)
+✔ [18868/19068] Built Kondo.HopCost (2.2s)
+✔ [18870/19068] Built Kondo.PairMap (1.8s)
+✔ [18871/19068] Built Kondo.PolarCopy (1.8s)
+✔ [18874/19068] Built Kondo.NestCap (1.8s)
+✔ [18876/19068] Built Kondo.BoxAction (1.8s)
+✔ [18878/19068] Built Kondo.NestDiff (1.9s)
+✔ [18880/19068] Built Kondo.YFlip (2.4s)
+✔ [18882/19068] Built Kondo.LegCap (1.9s)
+✔ [18884/19068] Built Kondo.SpinMirror (1.0s)
+✔ [18886/19068] Built Kondo.SlabPair (2.2s)
+✔ [18888/19068] Built Kondo.BoxSum (1.9s)
+✔ [18890/19068] Built Kondo.SlabTerms (3.5s)
+✔ [18892/19068] Built Kondo.ScoreCopy (1.8s)
+✔ [18894/19068] Built Kondo.SlabSlope (1.9s)
+✔ [18896/19068] Built Kondo.GramField (1.9s)
+✔ [18898/19068] Built Kondo.CapSum (1.8s)
+✔ [18900/19106] Built Kondo.DirGram (1.8s)
+✔ [18902/19106] Built Kondo.SlabSum (1.8s)
+✔ [18904/19106] Built Kondo.SpinScore (1.9s)
+✔ [18906/19106] Built Kondo.SlabTail (1.9s)
+✔ [18908/19106] Built Kondo.SpinCost (1.0s)
+✔ [18910/19106] Built Kondo.Recovery (2.3s)
+✔ [18912/19106] Built Kondo.Deform (2.0s)
+✔ [18914/19106] Built Kondo.MeanExp (2.1s)
+✔ [18916/19106] Built Kondo.MirrorClaim (1.8s)
+✔ [18918/19106] Built Kondo.S3Half (2.3s)
+✔ [18919/19106] Built Kondo.SeriesProd (2.0s)
+✔ [18922/19106] Built Kondo.SwapMirror (1.8s)
+✔ [18924/19106] Built Kondo.AvgLeg (2.1s)
+✔ [18926/19106] Built Kondo.S3Pair (1.9s)
+✔ [18928/19106] Built Kondo.SlabOperator (1.9s)
+✔ [18930/19106] Built Kondo.FreeMix (2.0s)
+✔ [18932/19106] Built Kondo.BarePair (2.4s)
+✔ [18934/19106] Built Kondo.BareCost (2.6s)
+✔ [18936/19136] Built Kondo.ShortMix (2.3s)
+✔ [18938/19140] Built Kondo.BandOff (2.0s)
+✔ [18940/19156] Built Kondo.UniformMix (3.2s)
+✔ [18942/19164] Built Kondo.CoarseLeg (1.9s)
+✔ [18944/19164] Built Kondo.RoughData (2.1s)
+✔ [18946/19164] Built Kondo.WaveBasis (2.0s)
+✔ [18948/19164] Built Kondo.RowPole (1.9s)
+✔ [18949/19164] Built Kondo.ModeDens (1.8s)
+✔ [18952/19164] Built Kondo.BandPole (2.4s)
+✔ [18953/19164] Built Kondo.RadialSum (2.0s)
+✔ [18954/19180] Built Kondo.DOSTail (2.4s)
+✔ [18958/19180] Built Kondo.BandInt (2.2s)
+✔ [18959/19180] Built Kondo.DOSUpper (2.2s)
+✔ [18962/19180] Built Kondo.DimLocal (2.8s)
+✔ [18964/19180] Built Kondo.QLog (2.1s)
+✔ [18965/19180] Built Kondo.PhaseZ (1.9s)
+✔ [18968/19182] Built Kondo.DimPair (2.1s)
+✔ [18970/19182] Built Kondo.LogTail (2.1s)
+✔ [18971/19182] Built Kondo.CubeWave (1.9s)
+✔ [18972/19182] Built Kondo.HoneyMode (2.3s)
+✔ [18973/19182] Built Kondo.Chord (2.3s)
+✔ [18978/19182] Built Kondo.EdgeAngle (2.5s)
+✔ [18979/19182] Built Kondo.DimState (2.1s)
+✔ [18982/19182] Built Kondo.ReflectKernel (1.8s)
+✔ [18983/19182] Built Kondo.CubeHop (1.0s)
+✔ [18984/19182] Built Kondo.TripleRoot (2.0s)
+✔ [18985/19182] Built Kondo.PhaseSum (1.0s)
+✔ [18986/19192] Built Kondo.FreqCode (1.0s)
+✔ [18992/19204] Built Kondo.DimCalc (1.8s)
+✔ [18994/19204] Built Kondo.Seam (1.9s)
+✔ [18995/19204] Built Kondo.CubeMode (2.1s)
+✔ [18996/19204] Built Kondo.Poisson (2.1s)
+✔ [18997/19204] Built Kondo.PoleGram (2.0s)
+✔ [18998/19204] Built Kondo.ArcCount (2.1s)
+✔ [19004/19204] Built Kondo.Frob (2.3s)
+✔ [19005/19204] Built Kondo.FoldMin (2.2s)
+✔ [19006/19204] Built Kondo.OddFold (2.4s)
+✔ [19007/19204] Built Kondo.PhaseRatio (2.3s)
+✔ [19008/19204] Built Kondo.HarmonicRow (1.0s)
+✔ [19009/19204] Built Kondo.ArcBox (1.9s)
+✔ [19016/19204] Built Kondo.SlopeInt (1.0s)
+✔ [19017/19204] Built Kondo.AllCuts (1.8s)
+✔ [19018/19204] Built Kondo.CubeBin (1.8s)
+✔ [19019/19204] Built Kondo.PhaseInv (2.1s)
+✔ [19020/19204] Built Kondo.WalkFour (2.2s)
+✔ [19021/19204] Built Kondo.UnifSpin (1.8s)
+✔ [19028/19204] Built Kondo.CutGrad (2.2s)
+✔ [19029/19204] Built Kondo.WallLine (1.0s)
+✔ [19030/19204] Built Kondo.CubeShell (1.9s)
+✔ [19031/19204] Built Kondo.ArcTrig (2.2s)
+✔ [19032/19204] Built Kondo.HoneyFour (3.3s)
+✔ [19037/19204] Built Kondo.PiWalk (1.9s)
+✔ [19040/19204] Built Kondo.TailMove (2.2s)
+✔ [19041/19208] Built Kondo.DimVar (2.2s)
+✔ [19042/19208] Built Kondo.CubePlane (2.2s)
+✔ [19043/19208] Built Kondo.CubeQ (2.3s)
+✔ [19044/19208] Built Kondo.AngleTight (2.8s)
+✔ [19050/19208] Built Kondo.CubeFour (2.3s)
+✔ [19052/19208] Built Kondo.CutMove (2.2s)
+✔ [19053/19208] Built Kondo.DimKernel (2.2s)
+✔ [19054/19208] Built Kondo.WallHop (2.0s)
+✔ [19055/19232] Built Kondo.CubeTime (1.0s)
+✔ [19056/19232] Built Kondo.GapFunc (2.5s)
+✔ [19062/19232] Built Kondo.EdgeBand (2.6s)
+✔ [19064/19232] Built Kondo.BendMin (2.4s)
+✔ [19065/19232] Built Kondo.DimLower (2.4s)
+✔ [19066/19232] Built Kondo.WallGate (2.1s)
+✔ [19067/19232] Built Kondo.GapAngle (2.6s)
+✔ [19068/19232] Built Kondo.ArcHyp (2.4s)
+✔ [19069/19232] Built Kondo.ProfileInt (2.1s)
+✔ [19076/19232] Built Kondo.DiagMin (2.1s)
+✔ [19078/19232] Built Kondo.BendCost (2.3s)
+✔ [19079/19232] Built Kondo.CubeReflect (1.8s)
+✔ [19080/19232] Built Kondo.GapBins (1.9s)
+✔ [19084/19232] Built Kondo.SelfLower (2.5s)
+✔ [19086/19232] Built Kondo.CostGrad (2.2s)
+✔ [19087/19232] Built Kondo.Pointer (2.1s)
+✔ [19088/19232] Built Kondo.GapAvg (2.3s)
+✔ [19092/19232] Built Kondo.Tracks (2.2s)
+✔ [19093/19232] Built Kondo.OneProbe (2.2s)
+✔ [19094/19246] Built Kondo.HoneyLog (1.0s)
+✔ [19098/19246] Built Kondo.Repair (2.0s)
+✔ [19099/19246] Built Kondo.Pinch (2.0s)
+✔ [19100/19246] Built Kondo.LogInt (2.3s)
+✔ [19104/19246] Built Kondo.Kraus (2.1s)
+✔ [19106/19246] Built Kondo.Rebate (2.4s)
+✔ [19107/19246] Built Kondo.Outcomes (1.9s)
+✔ [19108/19246] Built Kondo.LogMajor (2.0s)
+✔ [19112/19246] Built Kondo.Choi (1.9s)
+✔ [19114/19246] Built Kondo.TurnWall (2.1s)
+✔ [19115/19246] Built Kondo.SpinVal (2.2s)
+✔ [19116/19246] Built Kondo.LogKernel (2.2s)
+✔ [19120/19246] Built Kondo.ChoiExp (2.4s)
+✔ [19122/19246] Built Kondo.Idle (2.1s)
+✔ [19123/19246] Built Kondo.Panel (2.5s)
+✔ [19124/19246] Built Kondo.QuadCost (1.0s)
+✔ [19125/19246] Built Kondo.LogPoints (2.1s)
+✔ [19130/19246] Built Kondo.ChoiTwin (2.1s)
+✔ [19132/19246] Built Kondo.LiftWall (2.1s)
+✔ [19133/19246] Built Kondo.Wrap (2.4s)
+✔ [19134/19246] Built Kondo.PanelFace (2.5s)
+✔ [19135/19246] Built Kondo.Deflection (2.2s)
+✔ [19136/19246] Built Kondo.ModeFlip (2.1s)
+✔ [19142/19246] Built Kondo.ChoiPow (2.1s)
+✔ [19144/19246] Built Kondo.PanelGate (2.1s)
+✔ [19145/19246] Built Kondo.Damage (2.3s)
+✔ [19146/19246] Built Kondo.PairBand (2.2s)
+✔ [19150/19276] Built Kondo.KronMap (2.2s)
+✔ [19152/19276] Built Kondo.PanelWall (1.9s)
+✔ [19153/19276] Built Kondo.Meter (1.9s)
+✔ [19154/19288] Built Kondo.DampWeight (2.2s)
+✔ [19158/19288] Built Kondo.KronHeat (1.9s)
+✔ [19160/19288] Built Kondo.ReflectAtom (4.5s)
+✔ [19162/19288] Built Kondo.HoneyChart (2.1s)
+✔ [19163/19288] Built Kondo.MeasureLaw (2.1s)
+✔ [19164/19288] Built Kondo.DampInt (2.3s)
+✔ [19168/19288] Built Kondo.HalfOrder (2.1s)
+✔ [19170/19288] Built Kondo.RowIndex (1.9s)
+✔ [19171/19288] Built Kondo.HighLegs (2.4s)
+✔ [19174/19288] Built Kondo.ParityWall (2.2s)
+✔ [19176/19288] Built Kondo.BondsField (2.4s)
+✔ [19177/19288] Built Kondo.Slant (2.8s)
+✔ [19178/19288] Built Kondo.LogCost (2.3s)
+✔ [19182/19288] Built Kondo.FoldSide (2.3s)
+✔ [19184/19288] Built Kondo.Tilt (2.2s)
+✔ [19185/19288] Built Kondo.LogScale (2.6s)
+✔ [19188/19288] Built Kondo.FoldAtom (2.2s)
+✔ [19190/19288] Built Kondo.Ruler (2.1s)
+✔ [19191/19288] Built Kondo.Pitch (2.2s)
+✔ [19192/19288] Built Kondo.WeakBox (2.7s)
+✔ [19196/19288] Built Kondo.FoldJW (3.2s)
+✔ [19198/19288] Built Kondo.Rim (1.9s)
+✔ [19199/19288] Built Kondo.LegPrice (2.4s)
+✔ [19202/19288] Built Kondo.BridgeCAR (1.9s)
+✔ [19204/19288] Built Kondo.HoneyBend (2.1s)
+✔ [19205/19288] Built Kondo.SlopeCoeff (2.2s)
+✔ [19208/19288] Built Kondo.HopBlock (1.0s)
+✔ [19210/19288] Built Kondo.RatePoly (2.2s)
+✔ [19212/19288] Built Kondo.CutCAR (2.2s)
+✔ [19214/19288] Built Kondo.QComparison (2.2s)
+✔ [19216/19288] Built Kondo.KinWall (2.2s)
+✔ [19218/19288] Built Kondo.RKEstimate (1.9s)
+✔ [19220/19288] Built Kondo.WallSite (2.5s)
+✔ [19222/19288] Built Kondo.MeasPhys (1.0s)
+✔ [19223/19288] Built Kondo.EndBudget (2.2s)
+✔ [19226/19288] Built Kondo.JumpForm (1.0s)
+✔ [19228/19288] Built Kondo.HoneyRead (2.0s)
+✔ [19229/19288] Built Kondo.ReadMode (2.0s)
+✔ [19230/19288] Built Kondo.MatchBox (2.1s)
+✔ [19231/19288] Built Kondo.TightLeg (2.5s)
+✔ [19236/19288] Built Kondo.WallField (2.2s)
+✔ [19238/19288] Built Kondo.DrawGain (1.0s)
+✔ [19239/19288] Built Kondo.BasisLap (1.9s)
+✔ [19240/19288] Built Kondo.BandCap (2.1s)
+✔ [19241/19300] Built Kondo.MixedLaw (2.0s)
+✔ [19246/19300] Built Kondo.WallTest (1.9s)
+✔ [19247/19332] Built Kondo.WireMap (8.5s)
+✔ [19250/19332] Built Kondo.ModeCost (1.9s)
+✔ [19251/19332] Built Kondo.DimResult (2.4s)
+✔ [19252/19332] Built Kondo.CrossLaw (1.8s)
+✔ [19256/19342] Built Kondo.ConeDist (2.1s)
+✔ [19258/19348] Built Kondo.FieldWire (2.2s)
+✔ [19260/19348] Built Kondo.ModeFit (2.6s)
+✔ [19262/19354] Built Kondo.ConeOde (2.1s)
+✔ [19264/19358] Built Kondo.ForceWall (1.9s)
+✔ [19266/19358] Built Kondo.ModeLimit (1.0s)
+✔ [19268/19358] Built Kondo.PulseComm (2.2s)
+✔ [19270/19360] Built Kondo.HeatWall (2.1s)
+✔ [19272/19360] Built Kondo.ModeTrace (2.3s)
+✔ [19274/19360] Built Kondo.PulseFlow (2.7s)
+✔ [19276/19360] Built Kondo.HeatGram (1.0s)
+✔ [19278/19360] Built Kondo.MassLap (1.9s)
+✔ [19279/19360] Built Kondo.PulseCone (1.9s)
+✔ [19281/19360] Built Kondo.PulseKron (1.9s)
+✔ [19284/19360] Built Kondo.WallTherm (1.0s)
+✔ [19286/19360] Built Kondo.ModeDegree (1.9s)
+✔ [19288/19366] Built Kondo.PulseBracket (1.8s)
+✔ [19290/19370] Built Kondo.PhysWall (1.8s)
+✔ [19292/19370] Built Kondo.ModeFlux (1.0s)
+✔ [19294/19382] Built Kondo.PulseGram (2.6s)
+✔ [19296/19382] Built Kondo.ModeOpt (2.1s)
+✔ [19298/19382] Built Kondo.ShearPair (2.1s)
+✔ [19300/19382] Built Kondo.ModeTax (1.0s)
+✔ [19302/19384] Built Kondo.ShearBand (2.2s)
+✔ [19304/19384] Built Kondo.ModeTotal (1.9s)
+✔ [19306/19390] Built Kondo.ShearExp (2.1s)
+✔ [19308/19390] Built Kondo.ModeFinal (1.8s)
+✔ [19310/19394] Built Kondo.ShearGood (1.8s)
+✔ [19312/19408] Built Kondo.ShearComm (1.8s)
+✔ [19314/19408] Built Kondo.ShearSplit (1.8s)
+✔ [19316/19408] Built Kondo.ShearStack (1.8s)
+✔ [19318/19410] Built Kondo.ShearMany (2.0s)
+✔ [19320/19418] Built Kondo.ShearForm (2.0s)
+✔ [19322/19418] Built Kondo.ShearWall (1.9s)
+✔ [19324/19418] Built Kondo.ShearTrace (1.8s)
+✔ [19326/19418] Built Kondo.TagCAR (1.0s)
+✔ [19328/19418] Built Kondo.TagBase (1.9s)
+✔ [19330/19418] Built Kondo.TagGen (1.9s)
+✔ [19331/19418] Built Kondo.TagInk (1.9s)
+✔ [19334/19426] Built Kondo.TagStage (1.0s)
+✔ [19336/19434] Built Kondo.BitStep (2.1s)
+✔ [19338/19434] Built Kondo.BitMask (2.1s)
+✔ [19339/19434] Built Kondo.BitLadder (2.3s)
+✔ [19340/19434] Built Kondo.BitExp (2.2s)
+✔ [19341/19444] Built Kondo.BitPort (2.6s)
+✔ [19346/19444] Built Kondo.BitHalf (1.0s)
+✔ [19347/19444] Built Kondo.BitDeriv (2.4s)
+✔ [19348/19450] Built Kondo.BitBlock (2.8s)
+✔ [19352/19450] Built Kondo.BitLabel (1.9s)
+✔ [19353/19456] Built Kondo.BitDouble (1.0s)
+✔ [19354/19456] Built Kondo.BitSeal (2.1s)
+✔ [19358/19456] Built Kondo.BitTransport (2.2s)
+✔ [19359/19458] Built Kondo.BitSector (2.2s)
+✔ [19362/19458] Built Kondo.BitCross (1.0s)
+✔ [19363/19470] Built Kondo.BitWord (1.9s)
+✔ [19366/19470] Built Kondo.BitTrack (1.9s)
+✔ [19367/19470] Built Kondo.BitSpace (2.1s)
+✔ [19368/19470] Built Kondo.BitLinear (2.1s)
+✔ [19369/19476] Built Kondo.BitDuhamel (2.4s)
+✔ [19374/19480] Built Kondo.BitInter (2.1s)
+✔ [19376/19480] Built Kondo.BitScore (2.0s)
+✔ [19377/19480] Built Kondo.BitUnit (2.1s)
+✔ [19378/19480] Built Kondo.PhysLeg (1.9s)
+✔ [19382/19480] Built Kondo.BitSlope (2.2s)
+✔ [19383/19480] Built Kondo.BitCost (1.0s)
+✔ [19384/19480] Built Kondo.BitWire (2.0s)
+✔ [19385/19480] Built Kondo.BitHam (2.1s)
+✔ [19387/19480] Built Kondo.BitParity (2.1s)
+✔ [19392/19480] Built Kondo.BitRaw (1.0s)
+✔ [19393/19480] Built Kondo.BitOrder (1.0s)
+✔ [19395/19480] Built Kondo.BitLegMap (2.3s)
+✔ [19398/19482] Built Kondo.BitRead (1.9s)
+✔ [19400/19488] Built Kondo.BitMirror (2.0s)
+✔ [19402/19490] Built Kondo.ConeWalk (2.1s)
+✔ [19404/19490] Built Kondo.BitScale (1.0s)
+✔ [19406/19512] Built Kondo.ConeSite (2.0s)
+✔ [19408/19512] Built Kondo.BitNorm (1.0s)
+✔ [19410/19512] Built Kondo.ConeBill (2.2s)
+✔ [19412/19512] Built Kondo.ConeNest (1.0s)
+✔ [19413/19512] Built Kondo.ConeSeries (2.2s)
+✔ [19414/19512] Built Kondo.QuadBase (2.2s)
+✔ [19415/19512] Built Kondo.SliceCap (2.5s)
+✔ [19416/19512] Built Kondo.SliceDeriv (2.4s)
+✔ [19417/19512] Built Kondo.EdgePower (2.1s)
+✔ [19418/19512] Built Kondo.GroundScalar (2.2s)
+✔ [19419/19512] Built Kondo.GroundColumn (2.0s)
+✔ [19420/19520] Built Kondo.SlabWall (1.9s)
+✔ [19430/19520] Built Kondo.ConeAnti (2.3s)
+✔ [19431/19520] Built Kondo.ConeBound (2.0s)
+✔ [19432/19520] Built Kondo.QuadAlgebra (2.2s)
+✔ [19433/19520] Built Kondo.QuadLimit (1.9s)
+✔ [19434/19520] Built Kondo.DuoGram (1.0s)
+✔ [19435/19520] Built Kondo.SliceView (2.0s)
+✔ [19436/19520] Built Kondo.SliceFlow (2.3s)
+✔ [19437/19520] Built Kondo.GroundHeat (1.9s)
+✔ [19446/19520] Built Kondo.EdgeFlow (1.0s)
+✔ [19448/19520] Built Kondo.EdgeScore (1.9s)
+✔ [19450/19520] Built Kondo.ConeMix (1.0s)
+✔ [19451/19522] Built Kondo.QuadPrice (2.0s)
+✔ [19452/19522] Built Kondo.DuoBits (1.0s)
+✔ [19453/19522] Built Kondo.GroundEntries (2.0s)
+✔ [19457/19522] Built Kondo.GroundTilt (1.8s)
+✔ [19460/19522] Built Kondo.EdgeMax (2.0s)
+✔ [19462/19534] Built Kondo.EdgeGeom (1.0s)
+✔ [19463/19534] Built Kondo.ConeMotion (1.0s)
+✔ [19464/19534] Built Kondo.QuadExp (1.9s)
+✔ [19466/19534] Built Kondo.QuadBits (2.0s)
+✔ [19467/19534] Built Kondo.DuoFlow (2.3s)
+✔ [19471/19534] Built Kondo.GroundGap (2.1s)
+✔ [19474/19534] Built Kondo.EdgePanel (2.1s)
+✔ [19475/19534] Built Kondo.EdgeSize (1.9s)
+✔ [19478/19534] Built Kondo.ConeFinal (2.1s)
+✔ [19479/19534] Built Kondo.QuadBound (1.0s)
+✔ [19480/19534] Built Kondo.QuadCore (1.0s)
+✔ [19481/19534] Built Kondo.QuadPairs (2.1s)
+✔ [19482/19534] Built Kondo.DuoCap (1.9s)
+✔ [19483/19534] Built Kondo.DuoAnti (2.0s)
+✔ [19489/19534] Built Kondo.GroundOpt (2.1s)
+✔ [19492/19534] Built Kondo.EdgeCases (1.9s)
+✔ [19494/19534] Built Kondo.QuadExtract (2.2s)
+✔ [19495/19534] Built Kondo.ConeView (1.8s)
+✔ [19496/19534] Built Kondo.DuoJoint (1.9s)
+✔ [19500/19534] Built Kondo.EdgeGround (1.0s)
+✔ [19502/19534] Built Kondo.ConeDouble (1.9s)
+✔ [19503/19534] Built Kondo.GramBudget (2.1s)
+✔ [19506/19534] Built Kondo.CubeSlab (1.0s)
+✔ [19508/19534] Built Kondo.GramFieldSum (1.9s)
+✔ [19509/19534] Built Kondo.GramScore (2.2s)
+✔ [19512/19534] Built Kondo.EdgeField (2.1s)
+✔ [19514/19534] Built Kondo.GramFinal (1.9s)
+✔ [19515/19534] Built Kondo.QuadGram (1.7s)
+✔ [19518/19534] Built Kondo.QuadStrip (1.9s)
+✔ [19520/19534] Built Kondo.QuadDress (1.0s)
+✔ [19521/19534] Built Kondo.QuadSlope (1.8s)
+✔ [19524/19534] Built Kondo.GroundDress (1.9s)
+✔ [19525/19534] Built Kondo.QuadSlab (2.0s)
+✔ [19526/19534] Built Kondo.GroundMax (2.0s)
+✔ [19530/19534] Built Kondo.GroundMixed (1.9s)
+✔ [19532/19542] Built Kondo.CubeMixed (1.9s)
+✔ [19534/19546] Built Kondo.TrailTerm (2.1s)
+✔ [19536/19548] Built Kondo.TrailWalk (2.0s)
+✔ [19538/19548] Built Kondo.TrailLoad (2.1s)
+✔ [19540/19548] Built Kondo.TrailBody (1.8s)
+✔ [19542/19548] Built Kondo.TrailScore (1.9s)
+✔ [19544/19548] Built Kondo.TrailReach (1.8s)
+✔ [19545/19552] Built Kondo.TrailCount (1.9s)
+✔ [19548/19558] Built Kondo.TimeSign (1.9s)
+✔ [19550/19558] Built Kondo.TimeBit (1.9s)
+✔ [19552/19568] Built Kondo.TimeDeriv (1.0s)
+✔ [19554/19568] Built Kondo.TimeOrder (2.1s)
+✔ [19556/19568] Built Kondo.TimeGrade (2.1s)
+✔ [19557/19568] Built Kondo.TimeRow (2.2s)
+✔ [19560/19568] Built Kondo.TimeUnion (2.1s)
+✔ [19562/19572] Built Kondo.TimeEven (2.0s)
+✔ [19564/19576] Built Kondo.TimeCenter (2.1s)
+✔ [19566/19576] Built Kondo.TimeMap (2.0s)
+✔ [19568/19576] Built Kondo.TimeSingle (2.1s)
+✔ [19570/19576] Built Kondo.TimeBound (1.9s)
+✔ [19572/19576] Built Kondo.TimeFiber (1.9s)
+✔ [19574/19586] Built Kondo.TimePath (1.9s)
+✔ [19576/19586] Built Kondo.GasMass (1.0s)
+✔ [19578/19590] Built Kondo.GasMark (1.9s)
+✔ [19580/19590] Built Kondo.GasRate (1.8s)
+✔ [19582/19602] Built Kondo.GasEigen (2.1s)
+✔ [19584/19602] Built Kondo.GasRatio (2.1s)
+✔ [19586/19602] Built Kondo.GasNorm (2.1s)
+✔ [19588/19602] Built Kondo.GasRegular (2.0s)
+✔ [19589/19602] Built Kondo.GasScale (2.1s)
+✔ [19592/19610] Built Kondo.GasForm (2.0s)
+✔ [19594/19610] Built Kondo.GasLine (2.1s)
+✔ [19596/19610] Built Kondo.TimeJoin (1.9s)
+✔ [19598/19610] Built Kondo.TimeReplace (1.9s)
+✔ [19600/19610] Built Kondo.TimeTree (3.7s)
+✔ [19602/19610] Built Kondo.TimePeel (1.9s)
+✔ [19604/19610] Built Kondo.TimeCloud (2.2s)
+✔ [19606/19614] Built Kondo.TimeLink (2.0s)
+✔ [19608/19614] Built Kondo.TimeSpace (2.0s)
+✔ [19610/19626] Built Kondo.GasShift (2.1s)
+✔ [19612/19626] Built Kondo.GasMean (1.9s)
+✔ [19614/19628] Built Kondo.GasOrder (2.0s)
+✔ [19616/19628] Built Kondo.GasCompare (1.0s)
+✔ [19617/19650] Built Kondo.GasSym (2.2s)
+✔ [19620/19650] Built Kondo.GasControl (2.2s)
+✔ [19622/19654] Built Kondo.GasTurn (2.8s)
+✔ [19624/19658] Built Kondo.GasChart (2.2s)
+✔ [19626/19658] Built Kondo.TrailWeight (2.3s)
+✔ [19627/19658] Built Kondo.GasExp (2.3s)
+✔ [19630/19658] Built Kondo.GasLogBase (2.3s)
+✔ [19632/19666] Built Kondo.GasErase (2.2s)
+✔ [19634/19670] Built Kondo.GasLog (2.2s)
+✔ [19636/19678] Built Kondo.TrailAnti (1.0s)
+✔ [19638/19678] Built Kondo.GasStatic (2.2s)
+✔ [19640/19688] Built Kondo.TrailPair (1.9s)
+✔ [19642/19688] Built Kondo.GasSeam (2.1s)
+✔ [19644/19688] Built Kondo.ProbeGate (2.4s)
+✔ [19646/19696] Built Kondo.TimeSlope (2.2s)
+✔ [19648/19696] Built Kondo.ProbeTax (2.2s)
+✔ [19650/19696] Built Kondo.TimeFactor (2.2s)
+✔ [19652/19696] Built Kondo.TimeSeam (2.3s)
+✔ [19654/19698] Built Kondo.TimePhysical (2.1s)
+✔ [19656/19702] Built Kondo.TrailTail (2.4s)
+✔ [19658/19704] Built Kondo.TrailData (2.3s)
+✔ [19660/19704] Built Kondo.ProbeRoot (2.7s)
+✔ [19662/19704] Built Kondo.TrailCloud (2.1s)
+✔ [19663/19704] Built Kondo.TrailMass (2.2s)
+✔ [19664/19704] Built Kondo.TrailHit (2.2s)
+✔ [19668/19712] Built Kondo.ProbeGain (2.3s)
+✔ [19670/19716] Built Kondo.ProbeSpin (2.2s)
+✔ [19672/19716] Built Kondo.TrailGain (2.1s)
+✔ [19673/19716] Built Kondo.TrailCharge (2.5s)
+✔ [19674/19716] Built Kondo.ProbeSigns (2.2s)
+✔ [19675/19716] Built Kondo.TrailColumn (2.1s)
+✔ [19680/19716] Built Kondo.ProbeSweep (2.2s)
+✔ [19681/19716] Built Kondo.TrailTwin (2.4s)
+✔ [19684/19716] Built Kondo.TrailUniform (2.2s)
+✔ [19686/19718] Built Kondo.TrailDilute (2.3s)
+✔ [19688/19722] Built Kondo.ShieldField (2.4s)
+✔ [19690/19722] Built Kondo.ArrowBase (2.3s)
+✔ [19691/19722] Built Kondo.ShieldRim (2.6s)
+✔ [19694/19722] Built Kondo.ArrowRow (2.2s)
+✔ [19695/19722] Built Kondo.ProbeLocal (2.3s)
+✔ [19696/19726] Built Kondo.ProbeZone (2.1s)
+✔ [19700/19726] Built Kondo.ArrowCost (2.2s)
+✔ [19701/19726] Built Kondo.ProbeTail (2.3s)
+✔ [19702/19726] Built Kondo.TrailHeat (2.5s)
+✔ [19703/19730] Built Kondo.ProbeDevice (2.2s)
+✔ [19704/19730] Built Kondo.ProbeHeat (2.2s)
+✔ [19705/19734] Built Kondo.ProbeDensity (2.1s)
+✔ [19712/19734] Built Kondo.TrailProp (2.2s)
+✔ [19713/19734] Built Kondo.ProbeApprox (2.1s)
+✔ [19714/19734] Built Kondo.TrailEdge (2.1s)
+✔ [19716/19734] Built Kondo.ProbeConflict (1.8s)
+✔ [19717/19734] Built Kondo.ProbeReward (1.0s)
+✔ [19718/19734] Built Kondo.TrailPeak (2.1s)
+✔ [19719/19740] Built Kondo.ProbePacking (1.9s)
+✔ [19726/19740] Built Kondo.TrailDrift (2.3s)
+✔ [19728/19740] Built Kondo.TrailCenter (1.9s)
+✔ [19729/19740] Built Kondo.ProbeSum (2.0s)
+✔ [19730/19740] Built Kondo.ProbeSpread (2.1s)
+✔ [19734/19752] Built Kondo.TrailErase (2.1s)
+✔ [19736/19752] Built Kondo.TrailFlow (2.1s)
+✔ [19738/19752] Built Kondo.TrailPower (1.0s)
+✔ [19739/19756] Built Kondo.TrailSeam (2.2s)
+✔ [19742/19756] Built Kondo.TrailLog (1.9s)
+✔ [19744/19762] Built Kondo.ArrowHoney (2.3s)
+✔ [19746/19764] Built Kondo.TrailPressure (2.1s)
+✔ [19748/19764] Built Kondo.ShieldMirror (2.1s)
+✔ [19749/19772] Built Kondo.ArrowSmall (2.1s)
+✔ [19752/19772] Built Kondo.ShieldSeam (1.0s)
+✔ [19753/19772] Built Kondo.ArrowFlat (2.0s)
+✔ [19754/19772] Built Kondo.ArrowInsert (2.2s)
+✔ [19758/19780] Built Kondo.TrailFree (2.2s)
+✔ [19760/19780] Built Kondo.ArrowSeam (1.0s)
+✔ [19761/19780] Built Kondo.ArrowMirror (2.2s)
+✔ [19763/19780] Built Kondo.ShieldSmooth (2.3s)
+✔ [19765/19780] Built Kondo.TrailFinal (1.0s)
+✔ [19768/19798] Built Kondo.ArrowStatic (1.9s)
+✔ [19770/19798] Built Kondo.ArrowSmooth (2.4s)
+✔ [19771/19798] Built Kondo.ShieldYoung (2.2s)
+✔ [19774/19798] Built Kondo.ShieldStatic (2.1s)
+✔ [19776/19798] Built Kondo.ShieldPrice (2.5s)
+✔ [19777/19810] Built Kondo.ArrowYoung (2.3s)
+✔ [19780/19810] Built Kondo.HoneyFields (2.3s)
+✔ [19781/19810] Built Kondo.ArrowPrice (2.4s)
+✔ [19784/19814] Built Kondo.ProbeTransport (2.4s)
+✔ [19786/19818] Built Kondo.HoneyEdges (2.1s)
+✔ [19788/19826] Built Kondo.ProbeMove (2.3s)
+✔ [19790/19832] Built Kondo.ProbeGroup (2.1s)
+✔ [19792/19832] Built Kondo.ProbeJoint (2.3s)
+✔ [19794/19834] Built Kondo.PairSites (2.1s)
+✔ [19796/19834] Built Kondo.ProbeLinear (2.3s)
+✔ [19798/19844] Built Kondo.PairEndpoints (1.9s)
+✔ [19800/19854] Built Kondo.ProbeQuote (2.1s)
+✔ [19802/19854] Built Kondo.ProbeDrift (2.1s)
+✔ [19803/19860] Built Kondo.ProbeSlack (2.3s)
+✔ [19806/19860] Built Kondo.ProbeBatch (2.1s)
+✔ [19807/19860] Built Kondo.ProbeRegular (2.3s)
+✔ [19808/19860] Built Kondo.ProbeCover (2.2s)
+✔ [19812/19860] Built Kondo.PairForm (1.0s)
+✔ [19814/19860] Built Kondo.ProbeSpec (2.1s)
+✔ [19815/19860] Built Kondo.ProbeScale (2.1s)
+✔ [19816/19860] Built Kondo.ProbeNumbers (2.4s)
+✔ [19817/19860] Built Kondo.ProbeTrial (1.0s)
+✔ [19822/19860] Built Kondo.ProbeSquare (2.1s)
+✔ [19823/19860] Built Kondo.ProbeApply (2.0s)
+✔ [19826/19860] Built Kondo.HoneyMixed (2.0s)
+✔ [19828/19860] Built Kondo.PairMatch (1.0s)
+✔ [19829/19860] Built Kondo.PairCoeff (2.4s)
+✔ [19830/19860] Built Kondo.PairStamp (2.3s)
+✔ [19834/19860] Built Kondo.PairSample (2.1s)
+✔ [19835/19860] Built Kondo.PairSums (2.1s)
+✔ [19838/19860] Built Kondo.PairBound (1.0s)
+✔ [19839/19860] Built Kondo.PairPeriod (2.0s)
+✔ [19842/19860] Built Kondo.PairShort (2.1s)
+✔ [19844/19860] Built Kondo.PairSpace (2.2s)
+✔ [19846/19860] Built Kondo.PairCompact (2.3s)
+✔ [19848/19860] Built Kondo.PairPass (1.0s)
+✔ [19849/19860] Built Kondo.PairStable (2.2s)
+✔ [19851/19868] Built Kondo.PairClose (1.9s)
+✔ [19854/19868] Built Kondo.ReturnBin (1.9s)
+✔ [19855/19870] Built Kondo.PairBulk (1.0s)
+✔ [19858/19870] Built Kondo.ReturnModes (1.0s)
+✔ [19859/19870] Built Kondo.ReturnRoot (2.1s)
+✔ [19860/19870] Built Kondo.HoneyDistance (1.9s)
+✔ [19864/19870] Built Kondo.ReturnRatio (2.0s)
+✔ [19866/19880] Built Kondo.ReturnExpand (2.1s)
+✔ [19867/19880] Built Kondo.HoneyTransfer (1.0s)
+✔ [19870/19880] Built Kondo.ReturnScalar (2.0s)
+✔ [19872/19882] Built Kondo.ReturnStep (2.1s)
+✔ [19874/19886] Built Kondo.ReturnSum (2.0s)
+✔ [19876/19892] Built Kondo.WaveBill (2.4s)
+✔ [19878/19892] Built Kondo.ReturnDecay (2.2s)
+✔ [19880/19900] Built Kondo.WaveTax (2.2s)
+✔ [19882/19904] Built Kondo.WaveLow (2.4s)
+✔ [19884/19904] Built Kondo.ReturnHoney (2.0s)
+✔ [19885/19904] Built Kondo.WaveFloor (2.1s)
+✔ [19887/19904] Built Kondo.WaveLine (2.1s)
+✔ [19890/19918] Built Kondo.WaveTotal (1.9s)
+✔ [19892/19918] Built Kondo.WavePrice (1.9s)
+✔ [19894/19918] Built Kondo.WaveHoney (2.0s)
+✔ [19896/19924] Built Kondo.WalkLaw (2.0s)
+✔ [19898/19924] Built Kondo.WalkPacket (2.1s)
+✔ [19899/19924] Built Kondo.WalkEnergy (2.3s)
+✔ [19900/19932] Built Kondo.WalkPerm (2.0s)
+✔ [19904/19936] Built Kondo.WalkDot (2.2s)
+✔ [19905/19936] Built Kondo.WalkZone (2.1s)
+✔ [19906/19936] Built Kondo.WalkSignal (2.3s)
+✔ [19910/19944] Built Kondo.ReturnShell (2.3s)
+✔ [19912/19944] Built Kondo.WalkTrace (1.0s)
+✔ [19913/19944] Built Kondo.WalkSample (2.2s)
+✔ [19914/19950] Built Kondo.WalkKernel (2.1s)
+✔ [19918/19952] Built Kondo.WalkTel (1.8s)
+✔ [19920/19954] Built Kondo.WalkSmooth (2.1s)
+✔ [19921/19954] Built Kondo.WalkLocal (2.1s)
+✔ [19922/19954] Built Kondo.WalkCompare (2.0s)
+✔ [19926/19954] Built Kondo.WalkWidth (1.0s)
+✔ [19928/19954] Built Kondo.WalkTests (1.0s)
+✔ [19930/19958] Built Kondo.WalkRate (2.1s)
+✔ [19932/19958] Built Kondo.WalkLater (1.0s)
+✔ [19933/19958] Built Kondo.WalkGap (2.0s)
+✔ [19934/19974] Built Kondo.WalkFit (2.6s)
+✔ [19938/19974] Built Kondo.WalkShift (2.2s)
+✔ [19939/19982] Built Kondo.WalkSum (2.4s)
+✔ [19942/19982] Built Kondo.WalkCommute (2.1s)
+✔ [19943/19982] Built Kondo.WalkBound (2.2s)
+✔ [19946/19996] Built Kondo.WalkEstimate (2.0s)
+✔ [19948/19996] Built Kondo.WalkClosed (2.0s)
+✔ [19949/19996] Built Kondo.WalkPhysical (1.0s)
+✔ [19952/19996] Built Kondo.JointGap (2.2s)
+✔ [19954/19996] Built Kondo.JointBlock (2.0s)
+✔ [19956/19996] Built Kondo.WalkEnd (1.0s)
+✔ [19957/19996] Built Kondo.WalkCurve (2.1s)
+✔ [19960/19996] Built Kondo.JointParts (2.0s)
+✔ [19962/19996] Built Kondo.WalkStop (2.0s)
+✔ [19963/19996] Built Kondo.WalkOutside (2.1s)
+✔ [19964/19996] Built Kondo.WalkEqual (2.1s)
+✔ [19965/19996] Built Kondo.WalkFoot (2.1s)
+✔ [19970/19998] Built Kondo.JointLevels (1.0s)
+✔ [19972/19998] Built Kondo.WalkThin (2.1s)
+✔ [19973/19998] Built Kondo.WalkPoint (1.0s)
+✔ [19976/19998] Built Kondo.RevWall (2.0s)
+✔ [19978/20004] Built Kondo.WalkOuter (2.3s)
+✔ [19980/20012] Built Kondo.WalkLarge (2.4s)
+✔ [19982/20012] Built Kondo.RevJet (2.2s)
+✔ [19984/20012] Built Kondo.JointSum (2.0s)
+✔ [19985/20012] Built Kondo.JointBands (2.1s)
+✔ [19988/20012] Built Kondo.RevBarrier (2.3s)
+✔ [19990/20012] Built Kondo.RevEnds (2.1s)
+✔ [19992/20012] Built Kondo.JointBasis (2.1s)
+✔ [19993/20014] Built Kondo.JointMass (2.2s)
+✔ [19996/20014] Built Kondo.RevGrid (2.2s)
+✔ [19998/20020] Built Kondo.JointScale (2.3s)
+✔ [20000/20026] Built Kondo.RevMoment (2.2s)
+✔ [20002/20026] Built Kondo.JointMinimum (2.3s)
+✔ [20004/20032] Built Kondo.RevFraction (2.1s)
+✔ [20006/20032] Built Kondo.RevEnvelope (1.9s)
+✔ [20007/20032] Built Kondo.RevSeries (2.2s)
+✔ [20010/20032] Built Kondo.RevCentral (2.3s)
+✔ [20012/20032] Built Kondo.JointPass (2.3s)
+✔ [20013/20032] Built Kondo.RevConvolve (2.3s)
+✔ [20015/20032] Built Kondo.RevNat (1.9s)
+✔ [20018/20032] Built Kondo.RevSeriesUpper (1.9s)
+✔ [20020/20032] Built Kondo.HoneyInfrared (2.1s)
+✔ [20022/20032] Built Kondo.RevExact (2.2s)
+✔ [20024/20040] Built Kondo.RevIntSum (1.9s)
+✔ [20026/20040] Built Kondo.RevCheck (2.9s)
+✔ [20028/20042] Built Kondo.RevNumeral (1.9s)
+✔ [20030/20042] Built Kondo.RevCoeff (1.9s)
+✔ [20032/20048] Built Kondo.RevPrefix (2.0s)
+✔ [20034/20050] Built Kondo.RevAngle (1.0s)
+✔ [20036/20050] Built Kondo.RevDelta (1.0s)
+✔ [20037/20050] Built Kondo.RevDeriv (2.0s)
+✔ [20039/20052] Built Kondo.RevSums (2.3s)
+✔ [20042/20060] Built Kondo.RevDomain (2.1s)
+✔ [20044/20060] Built Kondo.RevMajor (1.9s)
+✔ [20045/20060] Built Kondo.RevIntegral (1.0s)
+✔ [20046/20060] Built Kondo.RevLimit (2.4s)
+✔ [20050/20062] Built Kondo.RevExtra (2.0s)
+✔ [20052/20066] Built Kondo.RevPoly (1.9s)
+✔ [20054/20074] Built Kondo.RevBound (2.2s)
+✔ [20056/20074] Built Kondo.RevWeight (2.0s)
+✔ [20058/20074] Built Kondo.RevKernel (2.1s)
+✔ [20059/20074] Built Kondo.RevOnSite (1.9s)
+✔ [20062/20076] Built Kondo.RevEven (1.9s)
+✔ [20063/20082] Built Kondo.RevSquare (2.0s)
+✔ [20066/20082] Built Kondo.RevAdjacent (2.1s)
+✔ [20068/20082] Built Kondo.RevValues (2.1s)
+✔ [20069/20090] Built Kondo.RevSquareInt (1.9s)
+✔ [20072/20090] Built Kondo.RevCap (1.0s)
+✔ [20073/20090] Built Kondo.RevMass (1.0s)
+✔ [20076/20090] Built Kondo.RevConvCap (2.0s)
+✔ [20078/20090] Built Kondo.RevOff (2.9s)
+✔ [20079/20090] Built Kondo.RevLocal (2.3s)
+✔ [20082/20090] Built Kondo.RevTail (2.2s)
+✔ [20084/20090] Built Kondo.RevEdge (2.0s)
+✔ [20086/20090] Built Kondo.RevDiag (2.1s)
+✔ [20088/20102] Built Kondo.HoneyKernel (2.1s)
+✔ [20090/20102] Built Kondo.BlochChar (2.2s)
+✔ [20092/20102] Built Kondo.RadialSym (2.1s)
+✔ [20094/20102] Built Kondo.RadialSix (2.3s)
+✔ [20096/20102] Built Kondo.RadialLength (2.2s)
+✔ [20098/20108] Built Kondo.RadialPhase (2.3s)
+✔ [20100/20108] Built Kondo.RadialBound (2.5s)
+✔ [20102/20108] Built Kondo.RadialShift (2.2s)
+✔ [20104/20110] Built Kondo.RadialBias (2.0s)
+✔ [20106/20110] Built Kondo.RadialTwist (2.1s)
+✔ [20108/20118] Built Kondo.BlochEigen (2.1s)
+✔ [20110/20134] Built Kondo.BlochGram (2.1s)
+✔ [20112/20134] Built Kondo.BlochCost (2.5s)
+✔ [20114/20146] Built Kondo.BlochFour (2.0s)
+✔ [20116/20146] Built Kondo.BlochRow (2.1s)
+✔ [20118/20148] Built Kondo.BlochSlice (2.3s)
+✔ [20120/20148] Built Kondo.BlochRight (1.0s)
+✔ [20122/20156] Built Kondo.BlochFrequency (1.0s)
+✔ [20124/20156] Built Kondo.BlochPoint (2.1s)
+✔ [20126/20156] Built Kondo.RadialScoreSum (2.3s)
+✔ [20128/20164] Built Kondo.RadialMid (2.1s)
+✔ [20130/20164] Built Kondo.RadialMoment (2.1s)
+✔ [20131/20164] Built Kondo.RadialDot (2.2s)
+✔ [20134/20168] Built Kondo.RadialWallis (1.0s)
+✔ [20136/20168] Built Kondo.RadialPair (2.2s)
+✔ [20138/20168] Built Kondo.RadialBeta (2.1s)
+✔ [20140/20172] Built Kondo.RadialGram (2.2s)
+✔ [20142/20172] Built Kondo.SpringWeight (2.8s)
+✔ [20143/20180] Built Kondo.SpringSides (2.5s)
+✔ [20146/20180] Built Kondo.RadialDet (2.5s)
+✔ [20148/20180] Built Kondo.BlochIntegral (2.0s)
+✔ [20150/20188] Built Kondo.SpringHalf (2.5s)
+✔ [20152/20188] Built Kondo.RadialDen (2.7s)
+✔ [20154/20202] Built Kondo.BlochPick (2.9s)
+✔ [20156/20202] Built Kondo.RadialSeries (2.3s)
+✔ [20158/20206] Built Kondo.BlochSelect (2.1s)
+✔ [20160/20206] Built Kondo.RadialLoss (2.5s)
+✔ [20161/20206] Built Kondo.RadialIntegral (2.6s)
+✔ [20164/20206] Built Kondo.RadialAverage (2.0s)
+✔ [20165/20206] Built Kondo.RadialCut (2.3s)
+✔ [20166/20206] Built Kondo.RadialRise (2.4s)
+✔ [20167/20206] Built Kondo.RadialFloor (2.1s)
+✔ [20168/20206] Built Kondo.RadialSlope (2.6s)
+✔ [20174/20206] Built Kondo.RadialBridge (2.2s)
+✔ [20175/20206] Built Kondo.RadialValues (2.6s)
+✔ [20178/20210] Built Kondo.RadialDigits (2.2s)
+✔ [20180/20210] Built Kondo.RadialPay (2.2s)
+✔ [20181/20210] Built Kondo.RadialSpread (2.6s)
+✔ [20184/20214] Built Kondo.RadialChord (2.4s)
+✔ [20186/20216] Built Kondo.GullPrice (2.8s)
+✔ [20188/20216] Built Kondo.GullPolys (2.4s)
+✔ [20189/20218] Built Kondo.RadialUse (2.3s)
+✔ [20192/20222] Built Kondo.GullRule (2.1s)
+✔ [20194/20222] Built Kondo.GullLine (2.2s)
+✔ [20195/20222] Built Kondo.GullQuad (2.8s)
+✔ [20196/20222] Built Kondo.RadialRate (2.2s)
+✔ [20200/20222] Built Kondo.GullOrder (2.0s)
+✔ [20201/20222] Built Kondo.GullBase (1.9s)
+✔ [20204/20226] Built Kondo.RadialZones (1.9s)
+✔ [20205/20226] Built Kondo.RadialWalk (2.1s)
+✔ [20208/20226] Built Kondo.GullBulk (1.9s)
+✔ [20210/20226] Built Kondo.GullInteger (1.8s)
+✔ [20212/20226] Built Kondo.RadialData (1.9s)
+✔ [20214/20226] Built Kondo.GullUnits (1.8s)
+✔ [20216/20226] Built Kondo.RadialLaws (2.3s)
+✔ [20218/20226] Built Kondo.RadialNumbers (2.0s)
+✔ [20219/20238] Built Kondo.RadialLow (2.3s)
+✔ [20222/20238] Built Kondo.SpringGain (2.2s)
+✔ [20223/20242] Built Kondo.HoneyDispersion (1.9s)
+✔ [20226/20242] Built Kondo.SpringDouble (2.3s)
+✔ [20228/20242] Built Kondo.SpringSteps (2.9s)
+✔ [20229/20242] Built Kondo.HoneyPrice (2.0s)
+✔ [20232/20242] Built Kondo.SpringGap (2.7s)
+✔ [20234/20242] Built Kondo.SpringFees (2.7s)
+✔ [20236/20242] Built Kondo.SpringConstants (2.5s)
+✔ [20238/20242] Built Kondo.SpringBuy (2.4s)
+✔ [20240/20254] Built Kondo.SpringResult (2.3s)
+✔ [20242/20254] Built Kondo.CoilChar (2.3s)
+✔ [20244/20258] Built Kondo.CoilSym (2.5s)
+✔ [20246/20260] Built Kondo.CoilShift (2.4s)
+✔ [20248/20278] Built Kondo.CoilOrbit (2.1s)
+✔ [20250/20280] Built Kondo.CoilInvert (2.1s)
+✔ [20252/20280] Built Kondo.AxisCoeff (2.2s)
+✔ [20253/20280] Built Kondo.AxisFrame (2.7s)
+✔ [20254/20280] Built Kondo.AxisRows (2.1s)
+✔ [20258/20280] Built Kondo.AxisSymbol (2.5s)
+✔ [20259/20280] Built Kondo.AxisPower (2.1s)
+✔ [20262/20280] Built Kondo.AxisFactor (2.0s)
+✔ [20264/20280] Built Kondo.AxisLoss (2.7s)
+✔ [20266/20280] Built Kondo.AxisLine (2.3s)
+✔ [20268/20284] Built Kondo.AxisAlias (2.2s)
+✔ [20270/20284] Built Kondo.AxisPeak (2.1s)
+✔ [20272/20284] Built Kondo.CoilDigits (2.0s)
+✔ [20274/20284] Built Kondo.AxisImage (2.1s)
+✔ [20276/20284] Built Kondo.AxisCmp (1.0s)
+✔ [20278/20284] Built Kondo.CoilCalc (3.0s)
+✔ [20280/20302] Built Kondo.AxisAvg (1.0s)
+✔ [20282/20302] Built Kondo.AxisCosts (2.0s)
+✔ [20284/20302] Built Kondo.CoilParts (2.0s)
+✔ [20286/20312] Built Kondo.CoilLocal (2.2s)
+✔ [20288/20324] Built Kondo.CoilBalance (2.5s)
+✔ [20290/20326] Built Kondo.CoilRatios (2.4s)
+✔ [20292/20326] Built Kondo.CoilHops (1.0s)
+✔ [20294/20338] Built Kondo.CoilCert (12s)
+✔ [20296/20346] Built Kondo.CoilExact (2.3s)
+✔ [20298/20346] Built Kondo.CoilSpecial (2.4s)
+✔ [20299/20350] Built Kondo.CoilCode (2.4s)
+✔ [20302/20350] Built Kondo.CoilTail (2.4s)
+✔ [20303/20350] Built Kondo.ReefPhase (1.8s)
+✔ [20304/20350] Built Kondo.CoilPrice (1.9s)
+✔ [20308/20350] Built Kondo.CoilRates (3.3s)
+✔ [20309/20362] Built Kondo.CoilSumA (2.1s)
+✔ [20312/20362] Built Kondo.CoilStart (1.8s)
+✔ [20313/20364] Built Kondo.CoilSumB (1.0s)
+✔ [20316/20370] Built Kondo.CoilPacket (1.9s)
+✔ [20318/20370] Built Kondo.CoilPackB (1.0s)
+✔ [20319/20370] Built Kondo.CoilPacketsA (2.0s)
+✔ [20320/20370] Built Kondo.CoilGate (1.0s)
+✔ [20324/20372] Built Kondo.ReefShape (1.0s)
+✔ [20326/20372] Built Kondo.CoilPacketsB (1.0s)
+✔ [20327/20378] Built Kondo.CoilIntegral (2.1s)
+✔ [20330/20378] Built Kondo.ReefAngle (1.0s)
+✔ [20331/20378] Built Kondo.ReefAmp (1.0s)
+✔ [20334/20388] Built Kondo.ReefEnds (2.3s)
+✔ [20335/20392] Built Kondo.CoilApprox (2.2s)
+✔ [20338/20392] Built Kondo.ReefCap (1.9s)
+✔ [20339/20392] Built Kondo.CoilRange (1.9s)
+✔ [20342/20392] Built Kondo.GullWeight (2.1s)
+✔ [20344/20394] Built Kondo.GullSettle (2.2s)
+✔ [20346/20396] Built Kondo.CoilShell (2.5s)
+✔ [20348/20404] Built Kondo.GullTable1 (1.8s)
+✔ [20350/20404] Built Kondo.AxisTwo (2.0s)
+✔ [20351/20404] Built Kondo.AxisBound (2.1s)
+✔ [20354/20404] Built Kondo.GullTable2 (1.8s)
+✔ [20356/20404] Built Kondo.GullTable3 (1.9s)
+✔ [20358/20404] Built Kondo.AxisPerm (1.9s)
+✔ [20360/20404] Built Kondo.GullCover (1.8s)
+✔ [20362/20406] Built Kondo.AxisCoord (2.0s)
+✔ [20364/20414] Built Kondo.AxisOrbit (2.2s)
+✔ [20366/20414] Built Kondo.ShoalTrace (1.9s)
+✔ [20368/20414] Built Kondo.AxisMark (2.1s)
+✔ [20369/20414] Built Kondo.AxisNear (2.0s)
+✔ [20370/20414] Built Kondo.ReefSpots (2.6s)
+✔ [20374/20422] Built Kondo.ShoalLoad (1.9s)
+✔ [20376/20422] Built Kondo.AxisSecond (2.3s)
+✔ [20377/20422] Built Kondo.ReefPattern (1.8s)
+✔ [20378/20422] Built Kondo.ReefInject (1.9s)
+✔ [20380/20422] Built Kondo.ShoalStochastic (1.0s)
+✔ [20384/20434] Built Kondo.ShoalTriangle (2.8s)
+✔ [20386/20434] Built Kondo.AxisUniform (1.8s)
+✔ [20387/20434] Built Kondo.ReefAcross (2.2s)
+✔ [20388/20434] Built Kondo.ReefSame (2.2s)
+✔ [20390/20434] Built Kondo.ShoalEven (1.9s)
+✔ [20393/20434] Built Kondo.ShoalPairs (1.0s)
+✔ [20396/20438] Built Kondo.NeelLine (2.1s)
+✔ [20398/20438] Built Kondo.ReefMin (2.3s)
+✔ [20399/20440] Built Kondo.ReefRows (1.9s)
+✔ [20402/20440] Built Kondo.ShoalRatio (2.0s)
+✔ [20403/20440] Built Kondo.NeelLow (2.3s)
+✔ [20404/20446] Built Kondo.ShoalCube (1.0s)
+✔ [20408/20446] Built Kondo.NeelConstants (3.1s)
+✔ [20409/20446] Built Kondo.ReefSample (1.8s)
+✔ [20410/20446] Built Kondo.ReefRestrict (1.9s)
+✔ [20414/20446] Built Kondo.SpringDimer (2.0s)
+✔ [20415/20446] Built Kondo.NeelDefect (2.0s)
+✔ [20418/20446] Built Kondo.ReefUnit (2.0s)
+✔ [20420/20446] Built Kondo.ShoalShift (2.0s)
+✔ [20422/20446] Built Kondo.ReefResult (1.9s)
+✔ [20424/20446] Built Kondo.ShoalSpots (1.9s)
+✔ [20426/20446] Built Kondo.GullZone (2.4s)
+✔ [20428/20454] Built Kondo.ShoalCenter (1.0s)
+✔ [20430/20454] Built Kondo.GullRadius (2.1s)
+✔ [20432/20454] Built Kondo.ShoalResult (1.8s)
+✔ [20434/20458] Built Kondo.WarmFirst (1.9s)
+✔ [20436/20462] Built Kondo.GullCell (1.8s)
+✔ [20438/20462] Built Kondo.WarmDouble (1.0s)
+✔ [20440/20462] Built Kondo.WarmRate (1.9s)
+✔ [20442/20462] Built Kondo.GullResult (1.8s)
+✔ [20444/20462] Built Kondo.WarmGeom (1.8s)
+✔ [20446/20462] Built Kondo.WarmPair (1.9s)
+✔ [20448/20462] Built Kondo.WarmScore (1.9s)
+✔ [20450/20472] Built Kondo.GullSum (2.3s)
+✔ [20452/20472] Built Kondo.WarmSegment (1.8s)
+✔ [20454/20472] Built Kondo.WarmSquare (1.9s)
+✔ [20455/20472] Built Kondo.NeelCharge (2.3s)
+✔ [20458/20478] Built Kondo.WarmBridge (2.1s)
+✔ [20460/20486] Built Kondo.WarmCross (2.3s)
+✔ [20461/20486] Built Kondo.NeelFinite (2.1s)
+✔ [20464/20486] Built Kondo.WarmLimit (1.9s)
+✔ [20466/20486] Built Kondo.WarmScale (2.1s)
+✔ [20467/20486] Built Kondo.WarmMarks (2.2s)
+✔ [20469/20486] Built Kondo.HoneyNeel (2.1s)
+✔ [20472/20486] Built Kondo.WarmRotate (2.0s)
+✔ [20474/20486] Built Kondo.WarmValue (2.2s)
+✔ [20476/20486] Built Kondo.WarmBound (2.1s)
+✔ [20478/20486] Built Kondo.WarmOpt (2.2s)
+✔ [20480/20498] Built Kondo.WarmLaw (1.9s)
+✔ [20482/20498] Built Kondo.WarmEdges (1.9s)
+✔ [20484/20498] Built Kondo.ThermoFree (1.8s)
+✔ [20486/20498] Built Kondo.CubeWarm (1.9s)
+✔ [20488/20508] Built Kondo.SectorBase (2.1s)
+✔ [20490/20512] Built Kondo.SignBlocks (2.1s)
+✔ [20492/20512] Built Kondo.SignLimit (3.0s)
+✔ [20493/20520] Built Kondo.SignJump (2.2s)
+✔ [20496/20520] Built Kondo.SignDrift (2.4s)
+✔ [20497/20520] Built Kondo.SignRaise (2.2s)
+✔ [20498/20520] Built Kondo.SignJoint (2.1s)
+✔ [20499/20520] Built Kondo.SignMask (2.4s)
+✔ [20504/20520] Built Kondo.SignBlockTrace (2.1s)
+✔ [20506/20520] Built Kondo.SignField (2.1s)
+✔ [20507/20520] Built Kondo.SignCauchy (2.1s)
+✔ [20510/20520] Built Kondo.SignHeat (2.2s)
+✔ [20511/20520] Built Kondo.SignSelect (2.0s)
+✔ [20514/20520] Built Kondo.SignRatio (2.1s)
+✔ [20516/20532] Built Kondo.SignValue (2.2s)
+✔ [20518/20532] Built Kondo.CubeSign (2.0s)
+✔ [20520/20540] Built Kondo.ThermoGibbs (2.1s)
+✔ [20522/20540] Built Kondo.ThermoPair (2.1s)
+✔ [20524/20540] Built Kondo.InterpDirect (2.0s)
+✔ [20526/20540] Built Kondo.InterpExtra (2.2s)
+✔ [20528/20540] Built Kondo.ThermoDual (2.1s)
+✔ [20530/20544] Built Kondo.InterpSlope (2.3s)
+✔ [20532/20552] Built Kondo.ThermoTrial (2.3s)
+✔ [20534/20552] Built Kondo.SectorExp (2.6s)
+✔ [20536/20552] Built Kondo.ThermoTangent (2.2s)
+✔ [20538/20552] Built Kondo.SectorTrace (2.6s)
+✔ [20539/20552] Built Kondo.SectorTile (2.1s)
+✔ [20542/20552] Built Kondo.InterpVary (2.7s)
+✔ [20544/20552] Built Kondo.SectorFreeze (2.2s)
+✔ [20546/20552] Built Kondo.InterpStep (2.1s)
+✔ [20548/20554] Built Kondo.SectorFree (2.2s)
+✔ [20550/20554] Built Kondo.InterpBound (2.5s)
+✔ [20552/20562] Built Kondo.ProbeRatio (2.2s)
+✔ [20554/20564] Built Kondo.InfoFrame (2.2s)
+✔ [20556/20564] Built Kondo.InfoGram (2.5s)
+✔ [20558/20564] Built Kondo.InfoMat (2.1s)
+✔ [20560/20572] Built Kondo.InfoTrace (2.0s)
+✔ [20562/20572] Built Kondo.InfoPrior (2.2s)
+✔ [20564/20584] Built Kondo.InfoLine (2.3s)
+✔ [20566/20584] Built Kondo.InfoLog (2.3s)
+✔ [20567/20584] Built Kondo.InfoBilinear (2.4s)
+✔ [20570/20596] Built Kondo.InfoPositive (2.1s)
+✔ [20572/20596] Built Kondo.InfoNorm (2.2s)
+✔ [20574/20596] Built Kondo.ProbeMean (2.3s)
+✔ [20576/20596] Built Kondo.ProbeTuned (2.2s)
+✔ [20578/20596] Built Kondo.InfoCompare (1.9s)
+✔ [20579/20596] Built Kondo.InfoSource (2.1s)
+✔ [20582/20598] Built Kondo.ProbeIntegral (2.0s)
+✔ [20584/20598] Built Kondo.InfoEntropy (2.1s)
+✔ [20586/20598] Built Kondo.ThermoDrift (1.9s)
+✔ [20588/20606] Built Kondo.InfoOne (1.0s)
+✔ [20590/20606] Built Kondo.ProbePoint (2.1s)
+✔ [20592/20620] Built Kondo.ThermoMap (1.9s)
+✔ [20594/20624] Built Kondo.ThermoKraus (1.9s)
+✔ [20596/20624] Built Kondo.ProbeCost (2.2s)
+✔ [20598/20628] Built Kondo.ThermoField (2.1s)
+✔ [20600/20628] Built Kondo.ThermoBlocks (1.0s)
+✔ [20602/20628] Built Kondo.ProbeSingle (1.9s)
+✔ [20604/20628] Built Kondo.ThermoIso (1.0s)
+✔ [20606/20628] Built Kondo.ProbeScan (2.0s)
+✔ [20608/20628] Built Kondo.ThermoSplit (1.9s)
+✔ [20610/20628] Built Kondo.ThermoSpin (2.1s)
+✔ [20612/20628] Built Kondo.ThermoMirror (2.1s)
+✔ [20614/20628] Built Kondo.ProbeFree (2.0s)
+✔ [20616/20628] Built Kondo.InterpSymm (2.2s)
+✔ [20618/20628] Built Kondo.InterpGain (2.3s)
+✔ [20619/20636] Built Kondo.InterpTest (2.2s)
+✔ [20622/20636] Built Kondo.InterpSpectral (2.1s)
+✔ [20623/20638] Built Kondo.InterpRow (2.0s)
+✔ [20626/20652] Built Kondo.CubicChar (2.0s)
+✔ [20628/20652] Built Kondo.CubeThermalModes (1.0s)
+✔ [20630/20652] Built Kondo.CubicHartley (1.9s)
+✔ [20632/20652] Built Kondo.CubicSym (2.0s)
+✔ [20634/20652] Built Kondo.CubicCoeff (1.9s)
+✔ [20635/20652] Built Kondo.CubicEigen (1.0s)
+✔ [20636/20652] Built Kondo.CubicShift (1.0s)
+✔ [20640/20668] Built Kondo.CubicRows (2.1s)
+✔ [20642/20678] Built Kondo.CubicNear (2.2s)
+✔ [20644/20678] Built Kondo.ColdApprox (2.7s)
+✔ [20646/20678] Built Kondo.CubicQpos (2.5s)
+✔ [20648/20678] Built Kondo.CubicBeta (2.2s)
+✔ [20650/20678] Built Kondo.ColdSum (2.2s)
+✔ [20652/20680] Built Kondo.CubicRadial (2.4s)
+✔ [20654/20680] Built Kondo.ColdStable (2.1s)
+✔ [20656/20680] Built Kondo.CubicNorm (2.2s)
+✔ [20657/20680] Built Kondo.CubicArc (2.1s)
+✔ [20660/20684] Built Kondo.ColdPowers (2.0s)
+✔ [20662/20692] Built Kondo.CubicGreen (2.3s)
+✔ [20664/20692] Built Kondo.ColdTest (2.0s)
+✔ [20665/20694] Built Kondo.CubicProb (2.2s)
+✔ [20668/20700] Built Kondo.InterpUnder (2.2s)
+✔ [20670/20700] Built Kondo.ColdRoot (2.7s)
+✔ [20671/20700] Built Kondo.ColdShift (2.1s)
+✔ [20672/20706] Built Kondo.CubicStep (2.1s)
+✔ [20676/20710] Built Kondo.ColdCombine (2.1s)
+✔ [20678/20710] Built Kondo.ColdMode (2.1s)
+✔ [20679/20710] Built Kondo.CubicSmall (2.2s)
+✔ [20680/20712] Built Kondo.CubicAxis (2.1s)
+✔ [20684/20712] Built Kondo.CubicDir (1.9s)
+✔ [20685/20712] Built Kondo.InterpMinor (2.2s)
+✔ [20686/20712] Built Kondo.CubicProduct (2.1s)
+✔ [20690/20712] Built Kondo.CubicL (1.9s)
+✔ [20691/20716] Built Kondo.CubicMean (1.0s)
+✔ [20694/20716] Built Kondo.CubicBox (1.0s)
+✔ [20695/20716] Built Kondo.CubicSeries (2.3s)
+✔ [20698/20718] Built Kondo.CWalkCount (2.2s)
+✔ [20700/20718] Built Kondo.CubicLow (2.8s)
+✔ [20701/20718] Built Kondo.CubicTrace (2.5s)
+✔ [20704/20718] Built Kondo.CWalkCert (1.9s)
+✔ [20705/20718] Built Kondo.CWalkDCert (1.9s)
+✔ [20708/20718] Built Kondo.CubicTimeScale (2.0s)
+✔ [20710/20722] Built Kondo.CubicBill (2.2s)
+✔ [20712/20722] Built Kondo.CubicPrice (2.2s)
+✔ [20714/20738] Built Kondo.CWalkTwice (2.5s)
+✔ [20716/20738] Built Kondo.CubicGrid (2.0s)
+✔ [20717/20738] Built Kondo.CWalkRotate (2.1s)
+✔ [20719/20738] Built Kondo.CWalkNorm (2.2s)
+✔ [20722/20738] Built Kondo.CWalkWeight (2.1s)
+✔ [20724/20746] Built Kondo.CubicFilter (2.1s)
+✔ [20726/20746] Built Kondo.CWalkScalar (1.0s)
+✔ [20728/20746] Built Kondo.CWalkScore (2.1s)
+✔ [20730/20754] Built Kondo.CWalkDispersion (2.0s)
+✔ [20732/20766] Built Kondo.CWalkGeom (2.0s)
+✔ [20734/20766] Built Kondo.CWalkSplit (2.1s)
+✔ [20735/20766] Built Kondo.CWalkPartial (2.0s)
+✔ [20738/20766] Built Kondo.CWalkSqueeze (2.1s)
+✔ [20740/20766] Built Kondo.CWalkTotal (2.5s)
+✔ [20741/20766] Built Kondo.CWalkTail (2.2s)
+✔ [20742/20766] Built Kondo.CWalkValue (2.0s)
+✔ [20746/20766] Built Kondo.CWalkRaise (2.2s)
+✔ [20748/20766] Built Kondo.CWalkSum (2.6s)
+✔ [20750/20766] Built Kondo.CWalkSize (2.7s)
+✔ [20752/20766] Built Kondo.CWalkConv (2.7s)
+✔ [20753/20766] Built Kondo.CWalkFilter (2.1s)
+✔ [20755/20766] Built Kondo.CWalkPole (2.2s)
+✔ [20758/20766] Built Kondo.CWalkDValue (2.2s)
+✔ [20760/20766] Built Kondo.CWalkDPoly (2.1s)
+✔ [20762/20766] Built Kondo.CWalkDBound (2.1s)
+✔ [20764/20768] Built Kondo.CWalkBound (2.6s)
+✔ [20766/20774] Built Kondo.RouteFee (2.2s)
+✔ [20768/20780] Built Kondo.RouteBase (2.2s)
+✔ [20770/20780] Built Kondo.RouteLoc (2.1s)
+✔ [20772/20786] Built Kondo.RouteHop (1.0s)
+✔ [20774/20786] Built Kondo.RouteSource (2.1s)
+✔ [20776/20786] Built Kondo.RouteEquation (1.9s)
+✔ [20778/20788] Built Kondo.RouteFlip (1.0s)
+✔ [20780/20788] Built Kondo.RouteProject (1.0s)
+✔ [20781/20788] Built Kondo.RouteDecay (1.9s)
+✔ [20783/20800] Built Kondo.RouteEdge (1.9s)
+✔ [20786/20800] Built Kondo.RouteComponents (2.9s)
+✔ [20788/20808] Built Kondo.RouteIteration (1.9s)
+✔ [20790/20808] Built Kondo.RoutePoly (1.9s)
+✔ [20792/20808] Built Kondo.RouteInt (2.2s)
+✔ [20794/20808] Built Kondo.RouteError (2.1s)
+✔ [20796/20808] Built Kondo.RouteLower (2.3s)
+✔ [20798/20808] Built Kondo.RouteEstimate (2.6s)
+✔ [20800/20820] Built Kondo.RouteBounds (2.1s)
+✔ [20802/20820] Built Kondo.RoutePay (2.2s)
+✔ [20804/20822] Built Kondo.RouteShift (2.1s)
+✔ [20806/20822] Built Kondo.RoutePerm (2.1s)
+✔ [20808/20822] Built Kondo.RouteCost (2.1s)
+✔ [20810/20824] Built Kondo.RouteDiv (1.0s)
+✔ [20812/20824] Built Kondo.RouteIdentity (1.9s)
+✔ [20814/20824] Built Kondo.RouteCodes (2.3s)
+✔ [20816/20844] Built Kondo.RouteBin (1.9s)
+✔ [20818/20844] Built Kondo.RouteNeighbor (2.1s)
+✔ [20820/20844] Built Kondo.RouteTone (2.2s)
+✔ [20822/20844] Built Kondo.RouteAxis (2.1s)
+✔ [20824/20844] Built Kondo.RouteMoment (1.0s)
+✔ [20826/20854] Built Kondo.RouteSmall (1.9s)
+✔ [20828/20854] Built Kondo.RouteStart (1.9s)
+✔ [20830/20862] Built Kondo.RouteRep (1.9s)
+✔ [20832/20866] Built Kondo.RouteCross (1.9s)
+✔ [20834/20870] Built Kondo.RouteWeights (1.9s)
+✔ [20836/20870] Built Kondo.RouteCache (1.8s)
+✔ [20837/20874] Built Kondo.RouteCert (2.1s)
+✔ [20840/20874] Built Kondo.RouteSeed0 (1.0s)
+✔ [20841/20874] Built Kondo.RouteSeed1 (2.2s)
+✔ [20842/20878] Built Kondo.RouteLocal (2.1s)
+✔ [20846/20878] Built Kondo.RouteRep0 (1.0s)
+✔ [20847/20878] Built Kondo.RouteRep1 (1.9s)
+✔ [20848/20882] Built Kondo.RouteLabel (1.0s)
+✔ [20852/20882] Built Kondo.RouteCert2 (8.3s)
+✔ [20853/20882] Built Kondo.RouteCert4 (35s)
+✔ [20854/20882] Built Kondo.RouteCert6 (48s)
+✔ [20855/20882] Built Kondo.RouteCert5 (25s)
+✔ [20856/20882] Built Kondo.RouteCert3 (7.4s)
+✔ [20857/20882] Built Kondo.RouteTest (2.3s)
+✔ [20858/20882] Built Kondo.RouteOrbit (1.8s)
+✔ [20863/20890] Built Kondo.RouteCert7 (13s)
+✔ [20868/20898] Built Kondo.RouteSite2 (1.8s)
+✔ [20869/20898] Built Kondo.RouteCert8 (3.5s)
+✔ [20870/20904] Built Kondo.RouteSite4 (1.9s)
+✔ [20871/20904] Built Kondo.RouteSite6 (1.9s)
+✔ [20872/20904] Built Kondo.RouteSite5 (1.8s)
+✔ [20873/20904] Built Kondo.RouteSite3 (1.8s)
+✔ [20874/20904] Built Kondo.RouteSite1 (1.8s)
+✔ [20877/20904] Built Kondo.RouteSite7 (1.7s)
+✔ [20884/20906] Built Kondo.RouteMirror (1.9s)
+✔ [20886/20912] Built Kondo.RouteSite8 (1.8s)
+✔ [20888/20912] Built Kondo.RouteLaw (1.9s)
+✔ [20890/20912] Built Kondo.RouteAtlas (1.8s)
+✔ [20892/20912] Built Kondo.RouteAdjacency (1.9s)
+✔ [20893/20912] Built Kondo.RouteTally (3.2s)
+✔ [20896/20912] Built Kondo.RoutePoints (1.9s)
+✔ [20898/20912] Built Kondo.RouteMembership (1.8s)
+✔ [20900/20912] Built Kondo.RouteMass (1.0s)
+✔ [20901/20920] Built Kondo.RouteInject (1.9s)
+✔ [20904/20926] Built Kondo.GridCos (1.9s)
+✔ [20905/20934] Built Kondo.RouteCoverage (1.9s)
+✔ [20908/20934] Built Kondo.GridProfile (1.8s)
+✔ [20909/20934] Built Kondo.GridAngle (1.0s)
+✔ [20910/20934] Built Kondo.RouteFraction (1.9s)
+✔ [20911/20934] Built Kondo.RouteBlock (1.9s)
+✔ [20916/20934] Built Kondo.GridFold (1.9s)
+✔ [20917/20934] Built Kondo.GridData (2.1s)
+✔ [20918/20936] Built Kondo.GridDigit (2.3s)
+✔ [20919/20936] Built Kondo.CubeExchange (1.8s)
+✔ [20924/20936] Built Kondo.GridGiven (1.9s)
+✔ [20925/20936] Built Kondo.GridRound (3.0s)
+✔ [20928/20936] Built Kondo.GridCode (1.8s)
+✔ [20930/20936] Built Kondo.GridEstimate (1.9s)
+✔ [20932/20936] Built Kondo.GridUniform (1.9s)
+✔ [20933/20948] Built Kondo.GridPerm (2.1s)
+✔ [20936/20948] Built Kondo.GridNear (1.9s)
+✔ [20938/20948] Built Kondo.GridWall (2.1s)
+✔ [20940/20962] Built Kondo.GridRest (1.9s)
+✔ [20942/20962] Built Kondo.GridEnd (2.1s)
+✔ [20944/20978] Built Kondo.GridTaylor (1.9s)
+✔ [20946/20978] Built Kondo.GridPower (2.3s)
+✔ [20947/20978] Built Kondo.GridAlias (1.8s)
+✔ [20949/20978] Built Kondo.GridLoss (1.9s)
+✔ [20952/20980] Built Kondo.GridTriangle (1.8s)
+✔ [20954/20980] Built Kondo.GridExcess (1.0s)
+✔ [20955/20982] Built Kondo.GridCompare (1.8s)
+✔ [20957/20986] Built Kondo.GridLower (1.8s)
+✔ [20960/20990] Built Kondo.GridPoly (2.1s)
+✔ [20962/20994] Built Kondo.GridFirst (1.0s)
+✔ [20964/20998] Built Kondo.GridGap (2.1s)
+✔ [20966/21006] Built Kondo.GridPrice (1.0s)
+✔ [20968/21006] Built Kondo.GridCut (1.8s)
+✔ [20970/21006] Built Kondo.GridBound (2.6s)
+✔ [20972/21006] Built Kondo.GridMoney (1.7s)
+✔ [20974/21006] Built Kondo.GridConversion (2.0s)
+✔ [20975/21006] Built Kondo.GridCert8 (2.6s)
+✔ [20976/21006] Built Kondo.GridCert7 (2.4s)
+✔ [20977/21006] Built Kondo.GridCert6 (2.3s)
+✔ [20978/21006] Built Kondo.GridCert5 (2.4s)
+✔ [20979/21006] Built Kondo.GridCert4 (2.2s)
+✔ [20980/21006] Built Kondo.GridCert3 (2.0s)
+✔ [20981/21006] Built Kondo.GridCert2 (1.0s)
+✔ [20982/21006] Built Kondo.GridCert1 (2.0s)
+✔ [20983/21006] Built Kondo.GridCert0 (1.0s)
+✔ [20984/21006] Built Kondo.GridCoord (2.1s)
+✔ [20996/21006] Built Kondo.GridValue (2.1s)
+✔ [20997/21006] Built Kondo.GridTotal (1.9s)
+✔ [20998/21010] Built Kondo.GridOrbit (2.2s)
+✔ [21002/21014] Built Kondo.GridSum (2.2s)
+✔ [21004/21018] Built Kondo.GridBoundFinal (2.3s)
+✔ [21006/21018] Built Kondo.WindowPeak (2.3s)
+✔ [21007/21028] Built Kondo.WindowBasic (2.1s)
+✔ [21010/21030] Built Kondo.WindowAlgebra (2.6s)
+✔ [21011/21030] Built Kondo.WindowConv (1.9s)
+✔ [21012/21030] Built Kondo.WindowResidue (2.1s)
+✔ [21013/21038] Built Kondo.WindowGreenCalc (2.4s)
+✔ [21018/21038] Built Kondo.WindowMove (2.1s)
+✔ [21019/21038] Built Kondo.WindowMoments (2.5s)
+✔ [21020/21048] Built Kondo.WindowGreen (2.3s)
+✔ [21024/21048] Built Kondo.WindowWeights (2.2s)
+✔ [21026/21058] Built Kondo.WindowCut (2.2s)
+✔ [21028/21058] Built Kondo.WindowPolyProduct (3.3s)
+✔ [21029/21058] Built Kondo.WindowPolyBudget (2.8s)
+✔ [21030/21058] Built Kondo.WindowPolyScale (2.0s)
+✔ [21034/21062] Built Kondo.WindowSpread (2.6s)
+✔ [21036/21062] Built Kondo.WindowNormalize (1.9s)
+✔ [21037/21064] Built Kondo.WindowPos (2.3s)
+✔ [21040/21064] Built Kondo.DemandScale (2.2s)
+✔ [21041/21064] Built Kondo.WindowTail (2.4s)
+✔ [21042/21064] Built Kondo.WindowGrant (2.5s)
+✔ [21046/21064] Built Kondo.WindowCharge (2.2s)
+✔ [21047/21072] Built Kondo.WindowTrial (2.6s)
+✔ [21050/21072] Built Kondo.DemandDiag (1.9s)
+✔ [21051/21074] Built Kondo.WindowSelect (2.1s)
+✔ [21054/21082] Built Kondo.DemandCost (2.1s)
+✔ [21056/21082] Built Kondo.DemandGain (2.4s)
+✔ [21057/21082] Built Kondo.DemandDrift (2.1s)
+✔ [21058/21082] Built Kondo.WindowAverage (2.2s)
+✔ [21059/21082] Built Kondo.WindowLoad (2.2s)
+✔ [21060/21082] Built Kondo.WindowRow (2.3s)
+✔ [21066/21084] Built Kondo.DemandTrace (2.0s)
+✔ [21068/21084] Built Kondo.DemandMeasure (2.2s)
+✔ [21069/21084] Built Kondo.WindowHigh (2.0s)
+✔ [21072/21084] Built Kondo.CubeBulk (1.9s)
+✔ [21074/21084] Built Kondo.DemandField (2.0s)
+✔ [21075/21084] Built Kondo.WindowGrand (2.0s)
+✔ [21078/21084] Built Kondo.DemandQuote (2.1s)
+✔ [21079/21084] Built Kondo.CubeGrandOrder (1.9s)
+✔ [21082/21094] Built Kondo.CubeFieldResponse (1.8s)
+✔ [21084/21096] Built Kondo.TileBundle (1.9s)
+✔ [21086/21104] Built Kondo.TileRank (1.7s)
+✔ [21088/21104] Built Kondo.TileLift (2.0s)
+✔ [21090/21110] Built Kondo.TileOrder (1.8s)
+✔ [21092/21110] Built Kondo.TileExp (1.0s)
+✔ [21093/21120] Built Kondo.TileLocal (1.8s)
+✔ [21096/21126] Built Kondo.TileWire (1.9s)
+✔ [21098/21126] Built Kondo.TileCopy (2.3s)
+✔ [21100/21126] Built Kondo.TileBonds (2.1s)
+✔ [21101/21126] Built Kondo.TilePoint (2.1s)
+✔ [21104/21126] Built Kondo.TileEnergy (1.9s)
+✔ [21105/21126] Built Kondo.TileFace (1.8s)
+✔ [21106/21126] Built Kondo.TileGauge (1.9s)
+✔ [21110/21130] Built Kondo.TileSeam (1.8s)
+✔ [21112/21134] Built Kondo.TileDensity (2.1s)
+✔ [21114/21134] Built Kondo.HotLoad (2.1s)
+✔ [21116/21134] Built Kondo.TileSlope (1.9s)
+✔ [21117/21134] Built Kondo.TileLimit (1.8s)
+✔ [21120/21140] Built Kondo.HotBias (2.1s)
+✔ [21122/21140] Built Kondo.HotLocal (1.9s)
+✔ [21124/21140] Built Kondo.HotKMS (2.1s)
+✔ [21125/21146] Built Kondo.TileQ (1.9s)
+✔ [21126/21146] Built Kondo.TileRight (1.9s)
+✔ [21130/21146] Built Kondo.HotCosts (1.9s)
+✔ [21132/21146] Built Kondo.HotRay (1.0s)
+✔ [21133/21146] Built Kondo.TileBulk (1.9s)
+✔ [21136/21146] Built Kondo.HotReach (1.0s)
+✔ [21138/21146] Built Kondo.HotBoth (1.8s)
+✔ [21139/21148] Built Kondo.CubeSpontaneous (1.7s)
+✔ [21142/21152] Built Kondo.HotRayMean (1.8s)
+✔ [21144/21164] Built Kondo.HotUnits (1.8s)
+✔ [21146/21164] Built Kondo.HotChange (1.9s)
+✔ [21148/21170] Built Kondo.HotShift (1.8s)
+✔ [21150/21170] Built Kondo.HotAcross (1.8s)
+✔ [21152/21170] Built Kondo.HotTc (1.7s)
+✔ [21153/21170] Built Kondo.HotTwirl (1.8s)
+✔ [21156/21170] Built Kondo.HotMix (1.8s)
+✔ [21158/21170] Built Kondo.HotRemove (1.8s)
+✔ [21160/21178] Built Kondo.HotAverage (1.8s)
+✔ [21162/21178] Built Kondo.HotBoost (1.8s)
+✔ [21164/21178] Built Kondo.WickCut (1.9s)
+✔ [21166/21178] Built Kondo.HotDecay (2.1s)
+✔ [21168/21184] Built Kondo.WickThermal (1.8s)
+✔ [21170/21184] Built Kondo.HotCube (1.8s)
+✔ [21172/21184] Built Kondo.WickBand (1.9s)
+✔ [21174/21184] Built Kondo.WickFrame (1.8s)
+✔ [21176/21184] Built Kondo.CubeHeatBound (1.8s)
+✔ [21178/21184] Built Kondo.WickLeg (1.0s)
+✔ [21180/21184] Built Kondo.WickMode (1.0s)
+✔ [21182/21192] Built Kondo.WickGround (2.2s)
+✔ [21184/21192] Built Kondo.WickPush (1.0s)
+✔ [21186/21212] Built Kondo.WickAction (1.0s)
+✔ [21188/21212] Built Kondo.WickBall (1.9s)
+✔ [21190/21218] Built Kondo.WickSign (2.0s)
+✔ [21192/21218] Built Kondo.WickNorm (2.2s)
+✔ [21193/21218] Built Kondo.WickProduct (2.3s)
+✔ [21194/21224] Built Kondo.WickEquation (2.1s)
+✔ [21196/21226] Built Kondo.WickRead (2.1s)
+✔ [21200/21226] Built Kondo.WickMove (2.2s)
+✔ [21202/21228] Built Kondo.WickIdentity (1.0s)
+✔ [21204/21238] Built Kondo.WickGrow (1.0s)
+✔ [21206/21238] Built Kondo.WickPf (2.1s)
+✔ [21208/21238] Built Kondo.WickClose (2.3s)
+✔ [21210/21238] Built Kondo.WickFlip (2.2s)
+✔ [21212/21238] Built Kondo.WickFinite (2.1s)
+✔ [21213/21238] Built Kondo.WickGram (2.2s)
+✔ [21216/21238] Built Kondo.WickAlternating (2.1s)
+✔ [21218/21238] Built Kondo.WickPairing (2.5s)
+✔ [21220/21238] Built Kondo.WickMap (2.1s)
+✔ [21222/21238] Built Kondo.WickInsert (2.2s)
+✔ [21224/21238] Built Kondo.WickSublist (1.0s)
+✔ [21226/21238] Built Kondo.WickSlice (2.3s)
+✔ [21227/21238] Built Kondo.WickOrdered (2.2s)
+✔ [21230/21246] Built Kondo.WickActual (2.1s)
+✔ [21232/21246] Built Kondo.WickPhysical (2.0s)
+✔ [21234/21250] Built Kondo.GasConfig (2.2s)
+✔ [21236/21252] Built Kondo.GasInsert (2.4s)
+✔ [21238/21268] Built Kondo.WickTie (2.2s)
+✔ [21240/21268] Built Kondo.GasData (2.3s)
+✔ [21242/21268] Built Kondo.GasTag (2.4s)
+✔ [21244/21268] Built Kondo.WickOrderedAll (2.1s)
+✔ [21246/21268] Built Kondo.GasMix (2.3s)
+✔ [21248/21268] Built Kondo.GasUsed (2.3s)
+✔ [21249/21268] Built Kondo.GasLink (2.2s)
+✔ [21252/21268] Built Kondo.GasBuild (2.3s)
+✔ [21254/21288] Built Kondo.GasVertex (2.3s)
+✔ [21256/21288] Built Kondo.GasBalance (2.4s)
+✔ [21258/21288] Built Kondo.WickHull (2.2s)
+✔ [21260/21288] Built Kondo.GasResponse (2.4s)
+✔ [21262/21288] Built Kondo.WickDual (2.3s)
+✔ [21264/21288] Built Kondo.GasRelay (2.0s)
+✔ [21266/21300] Built Kondo.WickSystem (2.2s)
+✔ [21268/21300] Built Kondo.GasLeaves (2.1s)
+✔ [21270/21302] Built Kondo.WickBundle (2.2s)
+✔ [21272/21302] Built Kondo.GasGrade (2.0s)
+✔ [21274/21302] Built Kondo.GasTrail (2.1s)
+✔ [21276/21302] Built Kondo.WickValue (2.2s)
+✔ [21278/21302] Built Kondo.GasSpins (2.1s)
+✔ [21280/21302] Built Kondo.GasTrain (2.2s)
+✔ [21282/21302] Built Kondo.WickTight (2.3s)
+✔ [21284/21302] Built Kondo.GasCharge (1.9s)
+✔ [21286/21302] Built Kondo.WickCouple (2.0s)
+✔ [21288/21302] Built Kondo.GasRemove (2.1s)
+✔ [21290/21302] Built Kondo.GasView (1.0s)
+✔ [21292/21302] Built Kondo.GasVacant (1.9s)
+✔ [21294/21302] Built Kondo.GasBranch (1.0s)
+✔ [21295/21302] Built Kondo.GasRough (1.9s)
+✔ [21298/21302] Built Kondo.GasTelescoping (1.0s)
+✔ [21299/21308] Built Kondo.GasBlank (1.9s)
+✔ [21302/21344] Built Kondo.CeilRates (1.9s)
+✔ [21304/21348] Built Kondo.CeilToll (2.1s)
+✔ [21306/21348] Built Kondo.CeilScalar (2.3s)
+✔ [21308/21350] Built Kondo.CeilPath (2.0s)
+✔ [21310/21364] Built Kondo.CeilSingle (2.1s)
+✔ [21312/21364] Built Kondo.CeilLoose (1.9s)
+✔ [21314/21366] Built Kondo.CeilStep (2.1s)
+✔ [21316/21366] Built Kondo.CeilPair (2.0s)
+✔ [21318/21366] Built Kondo.CeilChain (1.0s)
+✔ [21320/21366] Built Kondo.CeilBill (2.2s)
+✔ [21322/21372] Built Kondo.CeilUsed (1.0s)
+✔ [21324/21372] Built Kondo.CeilRemove (2.2s)
+✔ [21326/21372] Built Kondo.TablePauli (2.4s)
+✔ [21328/21382] Built Kondo.CeilBound (2.2s)
+✔ [21330/21386] Built Kondo.TableComm (1.0s)
+✔ [21332/21386] Built Kondo.CeilPinned (2.0s)
+✔ [21334/21392] Built Kondo.TablePacket (2.1s)
+✔ [21336/21396] Built Kondo.TableNeutral (2.1s)
+✔ [21338/21396] Built Kondo.CeilFlash (2.2s)
+✔ [21340/21396] Built Kondo.TableLocal (2.0s)
+✔ [21342/21396] Built Kondo.CeilShrink (2.3s)
+✔ [21343/21396] Built Kondo.TableHistory (2.1s)
+✔ [21345/21396] Built Kondo.TableAtom (2.1s)
+✔ [21348/21396] Built Kondo.CeilAnchor (2.2s)
+✔ [21349/21396] Built Kondo.TableAgree (2.2s)
+✔ [21351/21400] Built Kondo.TableTrace (2.3s)
+✔ [21354/21400] Built Kondo.CeilResidual (1.0s)
+✔ [21356/21408] Built Kondo.TableGrid (2.2s)
+✔ [21358/21408] Built Kondo.CeilCriterion (2.1s)
+✔ [21360/21422] Built Kondo.TableMatrix (2.0s)
+✔ [21362/21422] Built Kondo.CeilSpin (1.0s)
+✔ [21363/21422] Built Kondo.TableExchange (2.2s)
+✔ [21365/21422] Built Kondo.TableRec (1.8s)
+✔ [21368/21422] Built Kondo.CeilVisits (2.1s)
+✔ [21369/21422] Built Kondo.CeilJensen (2.0s)
+✔ [21370/21422] Built Kondo.CeilInverse (2.2s)
+✔ [21371/21422] Built Kondo.TableMotion (2.2s)
+✔ [21376/21422] Built Kondo.CeilVisitInv (2.0s)
+✔ [21377/21422] Built Kondo.CeilKernel (2.1s)
+✔ [21380/21422] Built Kondo.TableClock (2.1s)
+✔ [21382/21422] Built Kondo.CeilPin (1.9s)
+✔ [21384/21424] Built Kondo.TableSequence (2.3s)
+✔ [21386/21424] Built Kondo.CeilRaw (2.2s)
+✔ [21388/21424] Built Kondo.TablePiece (2.2s)
+✔ [21390/21440] Built Kondo.MeshNorm (2.0s)
+✔ [21392/21440] Built Kondo.CeilParameters (2.1s)
+✔ [21394/21442] Built Kondo.MeshPeak (2.2s)
+✔ [21396/21442] Built Kondo.MeshSchur (2.2s)
+✔ [21398/21442] Built Kondo.CeilScale (2.4s)
+✔ [21400/21442] Built Kondo.MeshShift (2.3s)
+✔ [21402/21442] Built Kondo.CeilControl (2.0s)
+✔ [21404/21442] Built Kondo.MeshAxes (2.2s)
+✔ [21406/21442] Built Kondo.CeilResponse (2.0s)
+✔ [21408/21452] Built Kondo.MeshKron (2.1s)
+✔ [21410/21452] Built Kondo.TableSum (2.2s)
+✔ [21411/21454] Built Kondo.TableSpin (2.3s)
+✔ [21414/21454] Built Kondo.MeshModal (2.1s)
+✔ [21416/21458] Built Kondo.MeshRotation (2.4s)
+✔ [21418/21458] Built Kondo.TablePower (2.4s)
+✔ [21419/21458] Built Kondo.TableSource (1.9s)
+✔ [21420/21458] Built Kondo.MeshMix (1.0s)
+✔ [21423/21458] Built Kondo.MeshCharge (1.0s)
+✔ [21426/21458] Built Kondo.MeshTime (2.2s)
+✔ [21428/21468] Built Kondo.TableLimit (2.5s)
+✔ [21430/21468] Built Kondo.MeshModalBound (1.9s)
+✔ [21432/21468] Built Kondo.MeshFermi (2.2s)
+✔ [21434/21468] Built Kondo.MeshMass (2.1s)
+✔ [21435/21468] Built Kondo.TableDerivative (2.6s)
+✔ [21438/21468] Built Kondo.MeshWindow (2.2s)
+✔ [21439/21468] Built Kondo.MeshLine (2.2s)
+✔ [21442/21468] Built Kondo.MeshFrame (2.1s)
+✔ [21443/21468] Built Kondo.TableThermal (2.3s)
+✔ [21446/21474] Built Kondo.MeshDecay (2.1s)
+✔ [21447/21474] Built Kondo.MeshFine (2.2s)
+✔ [21450/21474] Built Kondo.MeshBounds (2.2s)
+✔ [21451/21474] Built Kondo.TableIdentity (2.3s)
+✔ [21454/21476] Built Kondo.MeshEnergy (2.4s)
+✔ [21456/21480] Built Kondo.MeshControl (2.2s)
+✔ [21458/21480] Built Kondo.MeshCut (2.2s)
+✔ [21459/21480] Built Kondo.MeshSpace (2.2s)
+✔ [21460/21482] Built Kondo.TableField (2.2s)
+✔ [21463/21482] Built Kondo.MeshScale (2.3s)
+✔ [21466/21494] Built Kondo.MeshBond (2.3s)
+✔ [21468/21494] Built Kondo.MeshResidual (2.0s)
+✔ [21469/21494] Built Kondo.TableEstimate (2.1s)
+✔ [21470/21494] Built Kondo.MeshPrinciple (2.3s)
+✔ [21473/21498] Built Kondo.MeshMerge (2.2s)
+✔ [21475/21498] Built Kondo.MeshSpatialPeak (2.2s)
+✔ [21478/21498] Built Kondo.MeshAnti (2.2s)
+✔ [21480/21498] Built Kondo.MeshInverse (2.3s)
+✔ [21481/21498] Built Kondo.TableGibbs (2.3s)
+✔ [21484/21506] Built Kondo.MeshPrimitive (2.1s)
+✔ [21486/21506] Built Kondo.TableCube (2.3s)
+✔ [21488/21506] Built Kondo.MeshSquare (2.1s)
+✔ [21489/21506] Built Kondo.MeshJoint (2.2s)
+✔ [21492/21506] Built Kondo.MeshRepresent (2.1s)
+✔ [21493/21510] Built Kondo.MeshGrad (1.9s)
+✔ [21496/21510] Built Kondo.MeshSlowSum (2.1s)
+✔ [21497/21510] Built Kondo.MeshWeight (2.1s)
+✔ [21498/21510] Built Kondo.MeshPhysical (1.0s)
+✔ [21502/21512] Built Kondo.MeshParse (1.0s)
+✔ [21503/21518] Built Kondo.MeshError (2.0s)
+✔ [21506/21522] Built Kondo.MeshDecomp (1.0s)
+✔ [21508/21522] Built Kondo.MeshEvent (2.2s)
+✔ [21510/21534] Built Kondo.MeshTimeBound (2.1s)
+✔ [21512/21534] Built Kondo.MeshInterface (2.1s)
+✔ [21514/21534] Built Kondo.MeshSmooth (2.0s)
+✔ [21516/21534] Built Kondo.MeshGuard (2.2s)
+✔ [21518/21534] Built Kondo.MeshRates (2.1s)
+✔ [21519/21534] Built Kondo.MeshKernel (1.9s)
+✔ [21522/21534] Built Kondo.MeshFast (1.9s)
+✔ [21523/21534] Built Kondo.MeshSlow (1.0s)
+✔ [21526/21534] Built Kondo.MeshCombined (1.0s)
+✔ [21528/21540] Built Kondo.MeshFree (1.9s)
+✔ [21530/21548] Built Kondo.MeshFinish (2.0s)
+✔ [21532/21556] Built Kondo.RepRange (2.5s)
+✔ [21534/21556] Built Kondo.CubeThermalScale (1.9s)
+✔ [21536/21556] Built Kondo.RepFee (2.4s)
+✔ [21538/21556] Built Kondo.RepLoss (2.5s)
+✔ [21540/21556] Built Kondo.RepMode (1.0s)
+✔ [21542/21572] Built Kondo.RepCost (2.2s)
+✔ [21544/21572] Built Kondo.RepMixed (1.9s)
+✔ [21546/21572] Built Kondo.RepSlope (1.0s)
+✔ [21548/21572] Built Kondo.RepCurve (1.0s)
+✔ [21550/21572] Built Kondo.RepApprox (2.4s)
+✔ [21552/21572] Built Kondo.RepStep (2.1s)
+✔ [21554/21572] Built Kondo.RepFit (2.4s)
+✔ [21556/21572] Built Kondo.RepEndpoints (2.3s)
+✔ [21558/21572] Built Kondo.RepBill (2.1s)
+✔ [21560/21572] Built Kondo.RepMinor (2.0s)
+✔ [21562/21572] Built Kondo.RepLow (2.0s)
+✔ [21564/21572] Built Kondo.RepInfrared (2.4s)
+✔ [21566/21578] Built Kondo.RepGrand (2.3s)
+✔ [21568/21578] Built Kondo.RepBulk (2.3s)
+✔ [21570/21590] Built Kondo.NoisePick (2.1s)
+✔ [21572/21590] Built Kondo.RepOrder (2.1s)
+✔ [21573/21590] Built Kondo.NoiseProd (1.0s)
+✔ [21575/21594] Built Kondo.NoiseMix (2.1s)
+✔ [21578/21604] Built Kondo.NoiseDifferentiate (2.1s)
+✔ [21579/21604] Built Kondo.NoiseTransport (2.0s)
+✔ [21580/21608] Built Kondo.NoiseContract (2.1s)
+✔ [21584/21608] Built Kondo.NoiseVariation (2.1s)
+✔ [21585/21608] Built Kondo.NoiseRate (1.0s)
+✔ [21587/21608] Built Kondo.NoiseFlux (2.1s)
+✔ [21590/21612] Built Kondo.NoiseDerivative (1.0s)
+✔ [21592/21618] Built Kondo.NoisePath (2.1s)
+✔ [21594/21618] Built Kondo.NoiseTri (2.1s)
+✔ [21596/21618] Built Kondo.NoiseIncrease (2.1s)
+✔ [21597/21618] Built Kondo.NoiseTags (2.1s)
+✔ [21600/21618] Built Kondo.NoiseCarry (2.0s)
+✔ [21601/21618] Built Kondo.NoiseTime (2.1s)
+✔ [21604/21632] Built Kondo.NoiseTest (1.0s)
+✔ [21606/21632] Built Kondo.NoiseOrbit (1.0s)
+✔ [21608/21632] Built Kondo.NoisePerm (1.9s)
+✔ [21609/21634] Built Kondo.NoiseLinear (1.9s)
+✔ [21612/21634] Built Kondo.NoiseFiber (2.1s)
+✔ [21614/21634] Built Kondo.HubConstants (2.4s)
+✔ [21615/21634] Built Kondo.NoiseVacuum (2.1s)
+✔ [21616/21634] Built Kondo.NoiseClose (2.0s)
+✔ [21617/21634] Built Kondo.NoisePrefix (2.0s)
+✔ [21622/21634] Built Kondo.NoiseTensor (1.9s)
+✔ [21623/21634] Built Kondo.NoiseEquation (2.2s)
+✔ [21626/21634] Built Kondo.NoiseSubtract (2.1s)
+✔ [21628/21634] Built Kondo.NoiseTable (2.2s)
+✔ [21630/21634] Built Kondo.NoiseGrid (1.9s)
+✔ [21632/21654] Built Kondo.NoisePhysical (1.0s)
+✔ [21634/21670] Built Kondo.HubLaw (2.1s)
+✔ [21636/21670] Built Kondo.HubView (2.2s)
+✔ [21638/21670] Built Kondo.HubParity (2.5s)
+✔ [21640/21670] Built Kondo.HubRough (2.1s)
+✔ [21641/21670] Built Kondo.HubWeight (2.0s)
+✔ [21644/21670] Built Kondo.HubReady (2.2s)
+✔ [21646/21670] Built Kondo.HubPass (2.3s)
+✔ [21648/21682] Built Kondo.HubClose (2.6s)
+✔ [21650/21682] Built Kondo.HubOdd (2.1s)
+✔ [21652/21682] Built Kondo.QuartInsert (2.1s)
+✔ [21654/21682] Built Kondo.HubSingle (2.3s)
+✔ [21655/21682] Built Kondo.HubCut (2.2s)
+✔ [21656/21682] Built Kondo.HubFar (2.2s)
+✔ [21660/21682] Built Kondo.QuartRoot (2.2s)
+✔ [21662/21682] Built Kondo.HubReturn (2.3s)
+✔ [21664/21682] Built Kondo.QuartDress (2.2s)
+✔ [21666/21682] Built Kondo.HubBack (2.3s)
+✔ [21667/21682] Built Kondo.QuartSlope (2.4s)
+✔ [21669/21682] Built Kondo.QuartSlot (2.1s)
+✔ [21672/21682] Built Kondo.HubPair (2.6s)
+✔ [21674/21682] Built Kondo.QuartResponse (2.4s)
+✔ [21676/21682] Built Kondo.HubResidual (2.1s)
+✔ [21678/21700] Built Kondo.HubCriterion (2.2s)
+✔ [21680/21700] Built Kondo.HubApply (2.2s)
+✔ [21682/21700] Built Kondo.MeterDerivative (2.1s)
+✔ [21684/21700] Built Kondo.MeterTest (1.9s)
+✔ [21686/21700] Built Kondo.MeterPrefix (2.1s)
+✔ [21688/21700] Built Kondo.MeterClose (1.9s)
+✔ [21690/21700] Built Kondo.CenterShape (2.0s)
+✔ [21692/21730] Built Kondo.CenterShift (2.2s)
+✔ [21694/21730] Built Kondo.CenterRoutes (2.2s)
+✔ [21696/21742] Built Kondo.CenterInsert (2.1s)
+✔ [21698/21742] Built Kondo.BridgePath (2.1s)
+✔ [21700/21742] Built Kondo.CenterAlgebra (2.0s)
+✔ [21702/21742] Built Kondo.CenterHalf (1.0s)
+✔ [21704/21742] Built Kondo.BridgeReturn (2.1s)
+✔ [21706/21750] Built Kondo.CenterScatter (2.1s)
+✔ [21708/21750] Built Kondo.QuartVanish (1.0s)
+✔ [21709/21750] Built Kondo.CenterTracks (2.0s)
+✔ [21712/21750] Built Kondo.QuartRec (2.2s)
+✔ [21713/21750] Built Kondo.QuartOrder (1.8s)
+✔ [21714/21750] Built Kondo.CenterBudget (1.9s)
+✔ [21718/21770] Built Kondo.QuartTable (2.1s)
+✔ [21719/21772] Built Kondo.CenterSolve (1.9s)
+✔ [21722/21772] Built Kondo.QuartAtom (2.1s)
+✔ [21724/21772] Built Kondo.CenterTail (2.3s)
+✔ [21726/21772] Built Kondo.QuartMotion (1.0s)
+✔ [21728/21772] Built Kondo.CenterPoint (2.1s)
+✔ [21730/21772] Built Kondo.QuartPiece (1.8s)
+✔ [21732/21772] Built Kondo.CenterPair (2.0s)
+✔ [21734/21772] Built Kondo.QuartDerivative (2.4s)
+✔ [21736/21772] Built Kondo.CenterStart (2.4s)
+✔ [21738/21772] Built Kondo.QuartLimit (2.7s)
+✔ [21740/21772] Built Kondo.CenterTriple (1.0s)
+✔ [21742/21790] Built Kondo.CenterConditions (2.0s)
+✔ [21744/21790] Built Kondo.BridgeCollision (2.2s)
+✔ [21746/21790] Built Kondo.CenterRead (2.1s)
+✔ [21748/21790] Built Kondo.RipplePin (2.0s)
+✔ [21750/21790] Built Kondo.BridgeScale (2.2s)
+✔ [21752/21792] Built Kondo.CenterSharp (1.0s)
+✔ [21754/21792] Built Kondo.RippleTemperature (2.5s)
+✔ [21755/21792] Built Kondo.BridgeMesh (2.6s)
+✔ [21758/21804] Built Kondo.SquareState (2.1s)
+✔ [21760/21804] Built Kondo.RippleRaw (2.3s)
+✔ [21761/21804] Built Kondo.SquareStep (3.1s)
+✔ [21762/21808] Built Kondo.BridgeCriterion (2.2s)
+✔ [21766/21810] Built Kondo.SquareSelect (1.9s)
+✔ [21768/21810] Built Kondo.SquareTail (2.1s)
+✔ [21769/21810] Built Kondo.SquareExp (2.1s)
+✔ [21770/21810] Built Kondo.BridgeScreen (1.9s)
+✔ [21774/21818] Built Kondo.SquareCorners (2.1s)
+✔ [21776/21818] Built Kondo.SquareCost (2.1s)
+✔ [21777/21818] Built Kondo.RippleKernel (2.2s)
+✔ [21779/21825] Built Kondo.QuartDifference (1.9s)
+✔ [21783/21825] Built Kondo.SquareTilt (2.5s)
+✔ [21785/21825] Built Kondo.SquareLaw (2.2s)
+✔ [21786/21825] Built Kondo.RippleDelta (2.3s)
+✔ [21787/21825] Built Kondo.QuartGrid (2.3s)
+✔ [21791/21825] Built Kondo.SquareEntropy (2.5s)
+✔ [21793/21825] Built Kondo.QuartEstimate (2.0s)
+✔ [21795/21825] Built Kondo.QuartGibbs (2.3s)
+✔ [21797/21825] Built Kondo.RippleGibbs (2.3s)
+✔ [21798/21825] Built Kondo.QuartCube (2.2s)
+✔ [21801/21825] Built Kondo.RippleMoment (2.2s)
+✔ [21802/21825] Built Kondo.BridgeWindow (2.2s)
+✔ [21803/21825] Built Kondo.QuartScale (2.1s)
+✔ [21807/21825] Built Kondo.SquareRange (2.4s)
+✔ [21809/21825] Built Kondo.SquarePoint (2.4s)
+✔ [21810/21825] Built Kondo.SquarePrice (2.4s)
+✔ [21813/21825] Built Kondo.SquareVolume (2.5s)
+✔ [21814/21825] Built Kondo.SquareMGF (2.5s)
+✔ [21817/21825] Built Kondo.SquareBand (2.7s)
+✔ [21819/21825] Built Kondo.SquareLimit (2.4s)
+✔ [21821/21825] Built Kondo.SquareCurie (2.3s)
+✔ [21823/21825] Built Solution (2.1s)
+Build completed successfully (21825 jobs).
+'Kondo.exchange_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.singlet_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.car' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.car_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.plaquette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.ground_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.ground_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.singlet_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.free_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.bubble_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.tail_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cutoff_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cutoff_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_edge_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_edge_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.half_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.charge_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.plus_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.total_su' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.f_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.finite_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.uniform_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.sectors_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.charge_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.bipartite_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_block_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Kforce_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Kspin_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.torque_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.short_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.sharp_cut_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.response_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.modes_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.direct_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.rkky_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.rkky_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.rkky_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.rkky_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.gibbs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.rkky_thermal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.ground_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.thermal_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.slab_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_frequencies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_grand_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_grand_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_frequencies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_integrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.band_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.exchange_error_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_rkky' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_rkky' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.mirror_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.mirror_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.mirror_rkky' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_measurement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.dimer_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.physical_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.raiseS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.locZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.elZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.raiseC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.singlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.atSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.jw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.totalQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.kinetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.meanSinglet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.meanChargeSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.meanTriplet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.State' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.SpinZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Insulator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.tripZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.bonds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honeyStep' depends on axioms: [propext, Quot.sound]
+'Kondo.honeyJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honeyColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.delta' depends on axioms: [propext, Quot.sound]
+'Kondo.step' depends on axioms: [propext, Quot.sound]
+'Kondo.stagger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cubeJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cubeColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.ordering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.freeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.freeR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.bipartite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.freeTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.freeK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.bubbleTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.bubbleK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.zz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.SpinLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.SpinDecay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honeyMod' depends on axioms: [propext, Quot.sound]
+'Kondo.cubeMod' depends on axioms: [propext, Quot.sound]
+'Kondo.LocalResponse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.FiniteLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.SpinForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honeySign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cubeSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honeyShift' does not depend on any axioms
+'Kondo.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.meanSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.smear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honeyCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.signBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Kforce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Kspin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.torque' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Kcost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.fermi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.poleDen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.poleReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cutF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Resp.len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Levels.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.qSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.kernelNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.lowLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.lossR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.spinPatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.patchNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.crossed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.spinDrive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.patchLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.oneBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Flow.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Flow.damp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Flow.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Flow.hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Flow.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.FreeModes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.bandLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.FreeEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.spinPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.pairWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.rkky' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.minEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.moveCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.slopeLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.ForceChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.PathRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.RateBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.fieldCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.slopeTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.basicRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.chargeZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.selectQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.partitionQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.gibbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.offMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.offMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Slab.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Slab.halfLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Slab.splitPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Slab.slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.shortSpin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.TimeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.exchangeErrorScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.ExchangeControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.PointwiseExchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.MixedLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.MixedBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.bentSpin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Readout.fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Readout.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Readout.damage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Readout.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Readout.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Readout.Eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Readout.dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Readout.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Readout.load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Readout.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Readout.surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Readout.Modal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Clifford.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Clifford.field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Clifford.partitionF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Clifford.copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Orb' does not depend on any axioms
+'Kondo.Atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Config' does not depend on any axioms
+'Kondo.Op' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Honey' does not depend on any axioms
+'Kondo.Axis' does not depend on any axioms
+'Kondo.Period' does not depend on any axioms
+'Kondo.Cube' does not depend on any axioms
+'Kondo.slab_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Slab.gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Slab.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Slab.fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Slab.edgesBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.Slab.localMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_infrared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_dispersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.honey_neel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_thermal_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_thermal_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_thermal_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_exchange_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_grand_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_field_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_spontaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_heat_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.free_thermal_wick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.occupation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.free_thermal_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_thermal_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_hubbard_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.thermal_occupation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_hubbard_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_hubbard_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_curie_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kondo.cube_thermal_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked module inventory for all 1786 solution modules.
+Solution checked all 15501 kernel declarations, including 12701 theorems and 2479 definitions.
+Exact theorem types agree for all 114 statement slots.
+Challenge model checked all 195 kernel declarations, including 13 theorems and 182 definitions.
+All 181 named model declarations agree.
+Local interface diagnostic only. No export or kernel replay.
+comparator.json declarations and dependencies match for 114 targets
+Lean threads 1
+/opt/palomar/bin/con-ron: OK
+con-ron jobs 2
+114 theorems, 173 definitions
+Resolving dependencies
+Building Challenge
+⚠ [18250/18252] Replayed Challenge
+warning: Challenge.lean:90:8: declaration uses `sorry`
+warning: Challenge.lean:93:8: declaration uses `sorry`
+warning: Challenge.lean:97:8: declaration uses `sorry`
+warning: Challenge.lean:100:8: declaration uses `sorry`
+warning: Challenge.lean:105:8: declaration uses `sorry`
+warning: Challenge.lean:109:8: declaration uses `sorry`
+warning: Challenge.lean:112:8: declaration uses `sorry`
+warning: Challenge.lean:118:8: declaration uses `sorry`
+warning: Challenge.lean:123:8: declaration uses `sorry`
+warning: Challenge.lean:130:8: declaration uses `sorry`
+warning: Challenge.lean:147:8: declaration uses `sorry`
+warning: Challenge.lean:149:8: declaration uses `sorry`
+warning: Challenge.lean:151:8: declaration uses `sorry`
+warning: Challenge.lean:153:8: declaration uses `sorry`
+warning: Challenge.lean:159:8: declaration uses `sorry`
+warning: Challenge.lean:162:8: declaration uses `sorry`
+warning: Challenge.lean:164:8: declaration uses `sorry`
+warning: Challenge.lean:167:8: declaration uses `sorry`
+warning: Challenge.lean:168:8: declaration uses `sorry`
+warning: Challenge.lean:170:8: declaration uses `sorry`
+warning: Challenge.lean:172:8: declaration uses `sorry`
+warning: Challenge.lean:175:8: declaration uses `sorry`
+warning: Challenge.lean:180:8: declaration uses `sorry`
+warning: Challenge.lean:189:8: declaration uses `sorry`
+warning: Challenge.lean:196:8: declaration uses `sorry`
+warning: Challenge.lean:198:8: declaration uses `sorry`
+warning: Challenge.lean:213:8: declaration uses `sorry`
+warning: Challenge.lean:215:8: declaration uses `sorry`
+warning: Challenge.lean:217:8: declaration uses `sorry`
+warning: Challenge.lean:221:8: declaration uses `sorry`
+warning: Challenge.lean:229:8: declaration uses `sorry`
+warning: Challenge.lean:232:8: declaration uses `sorry`
+warning: Challenge.lean:243:8: declaration uses `sorry`
+warning: Challenge.lean:246:8: declaration uses `sorry`
+warning: Challenge.lean:248:8: declaration uses `sorry`
+warning: Challenge.lean:258:8: declaration uses `sorry`
+warning: Challenge.lean:264:8: declaration uses `sorry`
+warning: Challenge.lean:277:8: declaration uses `sorry`
+warning: Challenge.lean:281:8: declaration uses `sorry`
+warning: Challenge.lean:293:8: declaration uses `sorry`
+warning: Challenge.lean:294:8: declaration uses `sorry`
+warning: Challenge.lean:295:8: declaration uses `sorry`
+warning: Challenge.lean:296:8: declaration uses `sorry`
+warning: Challenge.lean:308:8: declaration uses `sorry`
+warning: Challenge.lean:329:8: declaration uses `sorry`
+warning: Challenge.lean:359:8: declaration uses `sorry`
+warning: Challenge.lean:361:8: declaration uses `sorry`
+warning: Challenge.lean:393:8: declaration uses `sorry`
+warning: Challenge.lean:399:8: declaration uses `sorry`
+warning: Challenge.lean:405:8: declaration uses `sorry`
+warning: Challenge.lean:412:8: declaration uses `sorry`
+warning: Challenge.lean:432:8: declaration uses `sorry`
+warning: Challenge.lean:441:8: declaration uses `sorry`
+warning: Challenge.lean:452:8: declaration uses `sorry`
+warning: Challenge.lean:458:8: declaration uses `sorry`
+warning: Challenge.lean:478:8: declaration uses `sorry`
+warning: Challenge.lean:489:8: declaration uses `sorry`
+warning: Challenge.lean:492:8: declaration uses `sorry`
+warning: Challenge.lean:494:8: declaration uses `sorry`
+warning: Challenge.lean:497:8: declaration uses `sorry`
+warning: Challenge.lean:501:8: declaration uses `sorry`
+warning: Challenge.lean:505:8: declaration uses `sorry`
+warning: Challenge.lean:510:8: declaration uses `sorry`
+warning: Challenge.lean:514:8: declaration uses `sorry`
+warning: Challenge.lean:528:8: declaration uses `sorry`
+warning: Challenge.lean:529:8: declaration uses `sorry`
+warning: Challenge.lean:531:8: declaration uses `sorry`
+warning: Challenge.lean:546:8: declaration uses `sorry`
+warning: Challenge.lean:548:8: declaration uses `sorry`
+warning: Challenge.lean:550:8: declaration uses `sorry`
+warning: Challenge.lean:557:8: declaration uses `sorry`
+warning: Challenge.lean:563:8: declaration uses `sorry`
+warning: Challenge.lean:574:8: declaration uses `sorry`
+warning: Challenge.lean:589:8: declaration uses `sorry`
+warning: Challenge.lean:594:8: declaration uses `sorry`
+warning: Challenge.lean:603:8: declaration uses `sorry`
+warning: Challenge.lean:608:8: declaration uses `sorry`
+warning: Challenge.lean:619:8: declaration uses `sorry`
+warning: Challenge.lean:625:8: declaration uses `sorry`
+warning: Challenge.lean:631:8: declaration uses `sorry`
+warning: Challenge.lean:662:8: declaration uses `sorry`
+warning: Challenge.lean:666:8: declaration uses `sorry`
+warning: Challenge.lean:681:8: declaration uses `sorry`
+warning: Challenge.lean:691:8: declaration uses `sorry`
+warning: Challenge.lean:719:8: declaration uses `sorry`
+warning: Challenge.lean:727:8: declaration uses `sorry`
+warning: Challenge.lean:737:8: declaration uses `sorry`
+warning: Challenge.lean:748:8: declaration uses `sorry`
+warning: Challenge.lean:760:8: declaration uses `sorry`
+warning: Challenge.lean:764:8: declaration uses `sorry`
+warning: Challenge.lean:771:8: declaration uses `sorry`
+warning: Challenge.lean:780:8: declaration uses `sorry`
+warning: Challenge.lean:803:8: declaration uses `sorry`
+warning: Challenge.lean:809:8: declaration uses `sorry`
+warning: Challenge.lean:823:8: declaration uses `sorry`
+warning: Challenge.lean:838:8: declaration uses `sorry`
+warning: Challenge.lean:850:8: declaration uses `sorry`
+warning: Challenge.lean:853:8: declaration uses `sorry`
+warning: Challenge.lean:857:8: declaration uses `sorry`
+warning: Challenge.lean:866:8: declaration uses `sorry`
+warning: Challenge.lean:874:8: declaration uses `sorry`
+warning: Challenge.lean:878:8: declaration uses `sorry`
+warning: Challenge.lean:889:8: declaration uses `sorry`
+warning: Challenge.lean:896:8: declaration uses `sorry`
+warning: Challenge.lean:916:8: declaration uses `sorry`
+warning: Challenge.lean:925:8: declaration uses `sorry`
+warning: Challenge.lean:935:8: declaration uses `sorry`
+warning: Challenge.lean:943:8: declaration uses `sorry`
+warning: Challenge.lean:945:8: declaration uses `sorry`
+warning: Challenge.lean:951:8: declaration uses `sorry`
+warning: Challenge.lean:961:8: declaration uses `sorry`
+warning: Challenge.lean:966:8: declaration uses `sorry`
+warning: Challenge.lean:971:8: declaration uses `sorry`
+warning: Challenge.lean:987:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Kondo.exchange_split, Kondo.singlet_sandwich, Kondo.car, Kondo.car_mixed, Kondo.plaquette, Kondo.ground_exists, Kondo.ground_budget, Kondo.singlet_weight, Kondo.honey_strong, Kondo.cube_strong, Kondo.free_unit, Kondo.bubble_sign, Kondo.tail_integrable, Kondo.cutoff_kernel, Kondo.cutoff_spread, Kondo.honey_edge_lower, Kondo.cube_edge_lower, Kondo.half_iff, Kondo.charge_H, Kondo.plus_H, Kondo.total_su, Kondo.f_sum, Kondo.finite_both, Kondo.uniform_both, Kondo.honey_uniform, Kondo.cube_uniform, Kondo.honey_decay, Kondo.cube_decay, Kondo.sectors_exist, Kondo.charge_plateau, Kondo.honey_local, Kondo.cube_local, Kondo.bipartite_finite, Kondo.honey_finite, Kondo.cube_finite, Kondo.honey_bulk, Kondo.cube_bulk, Kondo.honey_variance, Kondo.honey_block_decay, Kondo.Kforce_gram, Kondo.Kspin_gram, Kondo.torque_gram, Kondo.short_time, Kondo.sharp_cut_error, Kondo.response_ground, Kondo.modes_exist, Kondo.direct_ground, Kondo.rkky_shift, Kondo.rkky_near, Kondo.rkky_ground, Kondo.rkky_comparison, Kondo.gibbs_bound, Kondo.rkky_thermal, Kondo.ground_moment, Kondo.thermal_moment, Kondo.slab_recovery, Kondo.honey_time, Kondo.cube_frequencies, Kondo.cube_time, Kondo.cube_grand_time, Kondo.honey_grand_time, Kondo.honey_frequencies, Kondo.cube_integrals, Kondo.band_integral, Kondo.exchange_error_limit, Kondo.honey_rkky, Kondo.cube_rkky, Kondo.honey_response, Kondo.cube_response, Kondo.mirror_kernel, Kondo.mirror_energy, Kondo.mirror_rkky, Kondo.cube_gaussian, Kondo.cube_measurement, Kondo.cube_readout, Kondo.honey_gaussian, Kondo.honey_readout, Kondo.dimer_lower, Kondo.honey_dimer, Kondo.cube_dimer, Kondo.honey_modes, Kondo.cube_modes, Kondo.physical_wall, Kondo.slab_wall, Kondo.cube_slab, Kondo.cube_mixed, Kondo.honey_fields, Kondo.honey_edges, Kondo.honey_mixed, Kondo.honey_distance, Kondo.honey_transfer, Kondo.honey_infrared, Kondo.honey_kernel, Kondo.honey_dispersion, Kondo.honey_price, Kondo.honey_neel, Kondo.cube_thermal_mixed, Kondo.cube_thermal_sign, Kondo.cube_thermal_modes, Kondo.cube_exchange_window, Kondo.cube_grand_order, Kondo.cube_field_response, Kondo.cube_spontaneous, Kondo.cube_heat_bound, Kondo.free_thermal_wick, Kondo.occupation_bound, Kondo.free_thermal_ordered, Kondo.cube_thermal_scale, Kondo.cube_hubbard_order, Kondo.thermal_occupation_bound, Kondo.cube_hubbard_scale, Kondo.cube_hubbard_window, Kondo.cube_curie_bound, Kondo.cube_thermal_sharp, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Kondo.E, Kondo.lower, Kondo.raiseS, Kondo.locZ, Kondo.elZ, Kondo.raiseC, Kondo.exchange, Kondo.singlet, Kondo.charge, Kondo.parity, Kondo.atSite, Kondo.jw, Kondo.c, Kondo.totalQ, Kondo.M, Kondo.kinetic, Kondo.H, Kondo.P, Kondo.Q, Kondo.T, Kondo.meanSinglet, Kondo.meanChargeSq, Kondo.meanTriplet, Kondo.State, Kondo.Half, Kondo.Ground, Kondo.expect, Kondo.total, Kondo.plus, Kondo.axial, Kondo.SpinZero, Kondo.Sector, Kondo.Insulator, Kondo.loss, Kondo.tripZero, Kondo.bonds, Kondo.honeyStep, Kondo.honeyJ, Kondo.honeyColor, Kondo.delta, Kondo.step, Kondo.stagger, Kondo.gauge, Kondo.cubeJ, Kondo.cubeColor, Kondo.ordering, Kondo.freeA, Kondo.freeR, Kondo.bipartite, Kondo.freeTail, Kondo.freeK, Kondo.bubbleTail, Kondo.bubbleK, Kondo.comm, Kondo.zz, Kondo.SpinLimit, Kondo.SpinDecay, Kondo.honeyMod, Kondo.cubeMod, Kondo.LocalResponse, Kondo.FiniteLaw, Kondo.SpinForm, Kondo.honeySign, Kondo.cubeSign, Kondo.honeyShift, Kondo.square, Kondo.meanSq, Kondo.smear, Kondo.honeyCell, Kondo.signBit, Kondo.anti, Kondo.Kforce, Kondo.Kspin, Kondo.torque, Kondo.Kcost, Kondo.fermi, Kondo.poleDen, Kondo.poleReal, Kondo.cutF, Kondo.Resp.len, Kondo.Levels.tails, Kondo.turn, Kondo.qSq, Kondo.leading, Kondo.kernelNorm, Kondo.lowLoss, Kondo.lossR, Kondo.spinPatch, Kondo.patchNorm, Kondo.crossed, Kondo.spinDrive, Kondo.patchLoss, Kondo.Response, Kondo.oneBody, Kondo.Flow.size, Kondo.Flow.damp, Kondo.Flow.band, Kondo.Flow.hi, Kondo.Flow.cost, Kondo.Direct, Kondo.FreeModes, Kondo.bandLoss, Kondo.FreeEstimate, Kondo.spinPair, Kondo.pairWeight, Kondo.rkky, Kondo.incidence, Kondo.minEnergy, Kondo.moveCost, Kondo.slopeLoss, Kondo.ForceChoice, Kondo.PathRate, Kondo.RateBound, Kondo.fieldCost, Kondo.slopeTotal, Kondo.basicRate, Kondo.net, Kondo.chargeZero, Kondo.selectQ, Kondo.heat, Kondo.partitionQ, Kondo.gibbs, Kondo.offMass, Kondo.offMoment, Kondo.Cap, Kondo.Slab.motion, Kondo.Slab.halfLine, Kondo.Slab.splitPair, Kondo.Slab.slab, Kondo.shortSpin, Kondo.dirichlet, Kondo.TimeBound, Kondo.exchangeErrorScale, Kondo.ExchangeControl, Kondo.PointwiseExchange, Kondo.MixedLaw, Kondo.MixedBox, Kondo.bentSpin, Kondo.Isotropic, Kondo.Readout.fee, Kondo.Readout.spread, Kondo.Readout.damage, Kondo.Readout.output, Kondo.Readout.gain, Kondo.Readout.Eigen, Kondo.Readout.dir, Kondo.Readout.mass, Kondo.Readout.load, Kondo.Readout.price, Kondo.Readout.surplus, Kondo.Readout.Modal, Kondo.Clifford.source, Kondo.Clifford.field, Kondo.Clifford.partitionF, Kondo.Clifford.copy, Kondo.Slab.gaussian, Kondo.Slab.mixed, Kondo.Slab.fields, Kondo.Slab.edgesBound, Kondo.Slab.localMixed, Kondo.Slab.thermal, Kondo.freeBox, Kondo.freeBulk, Kondo.cubeMagnetization, Kondo.cubeTc, Kondo.Wick.Point, Kondo.Wick.Leg, Kondo.Wick.orient, Kondo.Wick.timed, Kondo.Wick.Before, Kondo.Wick.covariance, Kondo.Wick.pairing, Kondo.Wick.cut] from Challenge
+Building Solution
+Build completed successfully (21822 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Kondo.exchange_split, Kondo.singlet_sandwich, Kondo.car, Kondo.car_mixed, Kondo.plaquette, Kondo.ground_exists, Kondo.ground_budget, Kondo.singlet_weight, Kondo.honey_strong, Kondo.cube_strong, Kondo.free_unit, Kondo.bubble_sign, Kondo.tail_integrable, Kondo.cutoff_kernel, Kondo.cutoff_spread, Kondo.honey_edge_lower, Kondo.cube_edge_lower, Kondo.half_iff, Kondo.charge_H, Kondo.plus_H, Kondo.total_su, Kondo.f_sum, Kondo.finite_both, Kondo.uniform_both, Kondo.honey_uniform, Kondo.cube_uniform, Kondo.honey_decay, Kondo.cube_decay, Kondo.sectors_exist, Kondo.charge_plateau, Kondo.honey_local, Kondo.cube_local, Kondo.bipartite_finite, Kondo.honey_finite, Kondo.cube_finite, Kondo.honey_bulk, Kondo.cube_bulk, Kondo.honey_variance, Kondo.honey_block_decay, Kondo.Kforce_gram, Kondo.Kspin_gram, Kondo.torque_gram, Kondo.short_time, Kondo.sharp_cut_error, Kondo.response_ground, Kondo.modes_exist, Kondo.direct_ground, Kondo.rkky_shift, Kondo.rkky_near, Kondo.rkky_ground, Kondo.rkky_comparison, Kondo.gibbs_bound, Kondo.rkky_thermal, Kondo.ground_moment, Kondo.thermal_moment, Kondo.slab_recovery, Kondo.honey_time, Kondo.cube_frequencies, Kondo.cube_time, Kondo.cube_grand_time, Kondo.honey_grand_time, Kondo.honey_frequencies, Kondo.cube_integrals, Kondo.band_integral, Kondo.exchange_error_limit, Kondo.honey_rkky, Kondo.cube_rkky, Kondo.honey_response, Kondo.cube_response, Kondo.mirror_kernel, Kondo.mirror_energy, Kondo.mirror_rkky, Kondo.cube_gaussian, Kondo.cube_measurement, Kondo.cube_readout, Kondo.honey_gaussian, Kondo.honey_readout, Kondo.dimer_lower, Kondo.honey_dimer, Kondo.cube_dimer, Kondo.honey_modes, Kondo.cube_modes, Kondo.physical_wall, Kondo.slab_wall, Kondo.cube_slab, Kondo.cube_mixed, Kondo.honey_fields, Kondo.honey_edges, Kondo.honey_mixed, Kondo.honey_distance, Kondo.honey_transfer, Kondo.honey_infrared, Kondo.honey_kernel, Kondo.honey_dispersion, Kondo.honey_price, Kondo.honey_neel, Kondo.cube_thermal_mixed, Kondo.cube_thermal_sign, Kondo.cube_thermal_modes, Kondo.cube_exchange_window, Kondo.cube_grand_order, Kondo.cube_field_response, Kondo.cube_spontaneous, Kondo.cube_heat_bound, Kondo.free_thermal_wick, Kondo.occupation_bound, Kondo.free_thermal_ordered, Kondo.cube_thermal_scale, Kondo.cube_hubbard_order, Kondo.thermal_occupation_bound, Kondo.cube_hubbard_scale, Kondo.cube_hubbard_window, Kondo.cube_curie_bound, Kondo.cube_thermal_sharp, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Kondo.E, Kondo.lower, Kondo.raiseS, Kondo.locZ, Kondo.elZ, Kondo.raiseC, Kondo.exchange, Kondo.singlet, Kondo.charge, Kondo.parity, Kondo.atSite, Kondo.jw, Kondo.c, Kondo.totalQ, Kondo.M, Kondo.kinetic, Kondo.H, Kondo.P, Kondo.Q, Kondo.T, Kondo.meanSinglet, Kondo.meanChargeSq, Kondo.meanTriplet, Kondo.State, Kondo.Half, Kondo.Ground, Kondo.expect, Kondo.total, Kondo.plus, Kondo.axial, Kondo.SpinZero, Kondo.Sector, Kondo.Insulator, Kondo.loss, Kondo.tripZero, Kondo.bonds, Kondo.honeyStep, Kondo.honeyJ, Kondo.honeyColor, Kondo.delta, Kondo.step, Kondo.stagger, Kondo.gauge, Kondo.cubeJ, Kondo.cubeColor, Kondo.ordering, Kondo.freeA, Kondo.freeR, Kondo.bipartite, Kondo.freeTail, Kondo.freeK, Kondo.bubbleTail, Kondo.bubbleK, Kondo.comm, Kondo.zz, Kondo.SpinLimit, Kondo.SpinDecay, Kondo.honeyMod, Kondo.cubeMod, Kondo.LocalResponse, Kondo.FiniteLaw, Kondo.SpinForm, Kondo.honeySign, Kondo.cubeSign, Kondo.honeyShift, Kondo.square, Kondo.meanSq, Kondo.smear, Kondo.honeyCell, Kondo.signBit, Kondo.anti, Kondo.Kforce, Kondo.Kspin, Kondo.torque, Kondo.Kcost, Kondo.fermi, Kondo.poleDen, Kondo.poleReal, Kondo.cutF, Kondo.Resp.len, Kondo.Levels.tails, Kondo.turn, Kondo.qSq, Kondo.leading, Kondo.kernelNorm, Kondo.lowLoss, Kondo.lossR, Kondo.spinPatch, Kondo.patchNorm, Kondo.crossed, Kondo.spinDrive, Kondo.patchLoss, Kondo.Response, Kondo.oneBody, Kondo.Flow.size, Kondo.Flow.damp, Kondo.Flow.band, Kondo.Flow.hi, Kondo.Flow.cost, Kondo.Direct, Kondo.FreeModes, Kondo.bandLoss, Kondo.FreeEstimate, Kondo.spinPair, Kondo.pairWeight, Kondo.rkky, Kondo.incidence, Kondo.minEnergy, Kondo.moveCost, Kondo.slopeLoss, Kondo.ForceChoice, Kondo.PathRate, Kondo.RateBound, Kondo.fieldCost, Kondo.slopeTotal, Kondo.basicRate, Kondo.net, Kondo.chargeZero, Kondo.selectQ, Kondo.heat, Kondo.partitionQ, Kondo.gibbs, Kondo.offMass, Kondo.offMoment, Kondo.Cap, Kondo.Slab.motion, Kondo.Slab.halfLine, Kondo.Slab.splitPair, Kondo.Slab.slab, Kondo.shortSpin, Kondo.dirichlet, Kondo.TimeBound, Kondo.exchangeErrorScale, Kondo.ExchangeControl, Kondo.PointwiseExchange, Kondo.MixedLaw, Kondo.MixedBox, Kondo.bentSpin, Kondo.Isotropic, Kondo.Readout.fee, Kondo.Readout.spread, Kondo.Readout.damage, Kondo.Readout.output, Kondo.Readout.gain, Kondo.Readout.Eigen, Kondo.Readout.dir, Kondo.Readout.mass, Kondo.Readout.load, Kondo.Readout.price, Kondo.Readout.surplus, Kondo.Readout.Modal, Kondo.Clifford.source, Kondo.Clifford.field, Kondo.Clifford.partitionF, Kondo.Clifford.copy, Kondo.Slab.gaussian, Kondo.Slab.mixed, Kondo.Slab.fields, Kondo.Slab.edgesBound, Kondo.Slab.localMixed, Kondo.Slab.thermal, Kondo.freeBox, Kondo.freeBulk, Kondo.cubeMagnetization, Kondo.cubeTc, Kondo.Wick.Point, Kondo.Wick.Leg, Kondo.Wick.orient, Kondo.Wick.timed, Kondo.Wick.Before, Kondo.Wick.covariance, Kondo.Wick.pairing, Kondo.Wick.cut] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 79244 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+Sat Dec 26 11:45:33 UTC 2026
+	Command being timed: "bash -ec
+echo "Independent clean source snapshot, empty project build directory"
+test ! -e .lake/build
+df -h .
+date -u
+sha256sum "$CON_RON" lean-toolchain lakefile.toml lake-manifest.json Challenge.lean Solution.lean comparator.json
+find Kondo -type f -name "*.lean" -print0 | sort -z | xargs -0 sha256sum | sha256sum
+wc -lc Challenge.lean
+cp -a --reflink=auto "$KONDO_RUN_ROOT/formalizations/kondo_qpt/.lake/packages" .lake/packages
+test ! -e .lake/build
+lean --version
+lake --version
+git -C .lake/packages/mathlib rev-parse HEAD
+bash scripts/check.sh
+bash scripts/compare.sh
+date -u"
+	User time (seconds): 3515.56
+	System time (seconds): 539.30
+	Percent of CPU this job got: 88%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:16:05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8008536
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 36
+	Minor (reclaiming a frame) page faults: 145292139
+	Voluntary context switches: 1129230
+	Involuntary context switches: 18587
+	Swaps: 0
+	File system inputs: 608
+	File system outputs: 42286264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+cgroup memory.peak bytes 26135343104
+elapsed seconds 4566
